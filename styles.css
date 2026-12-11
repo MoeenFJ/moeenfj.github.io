@@ -12,8 +12,8 @@ body {
   margin: 0;
   font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   line-height: 1.62;
-  color: #e6e8ec;
-  background: #121316;
+  color: #1a1f2c;
+  background: #f8f7f3;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -80,14 +80,14 @@ code {
 }
 
 /* =========================================================
-   1. OVERVIEW (Dark Academic Monograph — Warm Obsidian)
+   1. OVERVIEW (Warm Sunlit Monograph)
    ========================================================= */
 .biome-overview {
-  background-color: #121316;
+  background-color: #f8f7f3;
   background-image:
-    radial-gradient(ellipse 70% 55% at 88% 10%, rgba(212, 180, 117, 0.08), transparent 65%),
-    radial-gradient(ellipse 55% 45% at 8% 85%, rgba(99, 102, 241, 0.06), transparent 60%);
-  color: #f0eee9;
+    radial-gradient(ellipse 70% 55% at 88% 10%, rgba(30, 58, 138, 0.06), transparent 65%),
+    radial-gradient(ellipse 55% 45% at 8% 85%, rgba(180, 140, 80, 0.06), transparent 60%);
+  color: #1a1f2c;
   padding: 5rem 0 4rem;
 }
 
@@ -97,7 +97,7 @@ code {
   font-size: 0.74rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #d4b475;
+  color: #1e3a8a;
   margin-bottom: 0.75rem;
   font-weight: 600;
 }
@@ -108,28 +108,28 @@ code {
   font-size: clamp(2rem, 4.5vw, 3.1rem);
   line-height: 1.12;
   letter-spacing: -0.02em;
-  color: #faf8f4;
+  color: #111827;
 }
 
 .ov-alias {
   margin: 0 0 1.15rem;
-  color: #9ca3af;
+  color: #525866;
   font-size: 1rem;
 }
 
 .ov-alias strong {
-  color: #e6d5b2;
+  color: #1e3a8a;
 }
 
 .ov-lead {
   margin: 0 0 1.75rem;
   font-size: 1.1rem;
-  color: #b7beca;
+  color: #3f4654;
   max-width: 720px;
 }
 
 .ov-lead strong {
-  color: #f4f2ed;
+  color: #111827;
 }
 
 .ov-actions {
@@ -146,29 +146,29 @@ code {
   border-radius: 5px;
   font-size: 0.88rem;
   font-weight: 600;
-  border: 1px solid #2c303a;
-  background: #1a1c22;
-  color: #f0eee9;
+  border: 1px solid #d5d0c5;
+  background: #ffffff;
+  color: #1a1f2c;
   cursor: pointer;
   font-family: inherit;
   transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .ov-btn:hover {
-  border-color: #d4b475;
-  background: #21242c;
+  border-color: #1e3a8a;
+  background: #f9fafb;
   text-decoration: none;
 }
 
 .ov-btn-primary {
-  background: #d4b475;
-  border-color: #d4b475;
-  color: #14120e;
+  background: #1e3a8a;
+  border-color: #1e3a8a;
+  color: #ffffff;
 }
 
 .ov-btn-primary:hover {
-  background: #e2c68d;
-  border-color: #e2c68d;
+  background: #172554;
+  border-color: #172554;
 }
 
 .ov-split {
@@ -182,9 +182,9 @@ code {
   font-family: "Source Serif 4", Georgia, serif;
   margin: 0 0 0.9rem;
   font-size: 1.3rem;
-  color: #faf8f4;
+  color: #111827;
   padding-bottom: 0.45rem;
-  border-bottom: 1px solid #292c34;
+  border-bottom: 1px solid #dfdacf;
 }
 
 .ov-list {
@@ -194,14 +194,14 @@ code {
 }
 
 .ov-card {
-  background: rgba(25, 27, 33, 0.92);
-  border: 1px solid #2a2d36;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #dfdacf;
   padding: 1.05rem 1.15rem;
   border-radius: 5px;
 }
 
 .ov-card-accent {
-  border-left: 3px solid #d4b475;
+  border-left: 3px solid #1e3a8a;
 }
 
 .ov-card-head {
@@ -217,13 +217,13 @@ code {
   margin: 0;
   font-size: 1rem;
   font-weight: 600;
-  color: #f4f2ed;
+  color: #111827;
 }
 
 .ov-tag {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.72rem;
-  color: #d4b475;
+  color: #1e3a8a;
   font-weight: 600;
 }
 
@@ -231,25 +231,25 @@ code {
   margin: 0 0 0.3rem;
   font-size: 0.85rem;
   font-weight: 600;
-  color: #d1d5db;
+  color: #374151;
 }
 
 .ov-card p {
   margin: 0;
   font-size: 0.88rem;
-  color: #9ca3af;
+  color: #525866;
 }
 
 .ov-card strong {
-  color: #e5e7eb;
+  color: #1f2937;
 }
 
 /* =========================================================
-   2. COMPUTER ARCHITECTURE (Dark Silicon Indigo & Copper)
+   2. COMPUTER ARCHITECTURE (Light Silicon Cleanroom)
    ========================================================= */
 .biome-arch {
-  background-color: #0f1422;
-  color: #e8edf7;
+  background-color: #edf1f8;
+  color: #111827;
 }
 
 .biome-arch::before {
@@ -257,10 +257,10 @@ code {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to bottom, #0f1422 0%, transparent 12%, transparent 88%, #0f1422 100%),
-    radial-gradient(ellipse 52% 55% at 90% 18%, rgba(129, 140, 248, 0.14), transparent 68%),
-    radial-gradient(ellipse 42% 48% at 10% 82%, rgba(245, 158, 11, 0.08), transparent 65%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='600' viewBox='0 0 900 600'%3E%3Cg fill='none' stroke='%23818cf8' stroke-opacity='0.11' stroke-width='1.4'%3E%3Crect x='600' y='35' width='255' height='190' rx='4'/%3E%3Crect x='628' y='62' width='86' height='62'/%3E%3Crect x='734' y='62' width='94' height='62'/%3E%3Crect x='628' y='142' width='200' height='58'/%3E%3Cpath d='M500 90h100M455 155h145M710 225v145l-85 85H350'/%3E%3Ccircle cx='500' cy='90' r='4' fill='%23f59e0b' fill-opacity='0.35'/%3E%3Ccircle cx='455' cy='155' r='4' fill='%23f59e0b' fill-opacity='0.35'/%3E%3Ccircle cx='350' cy='455' r='5' fill='%23818cf8' fill-opacity='0.35'/%3E%3C/g%3E%3C/svg%3E") right center / cover no-repeat;
+    linear-gradient(to bottom, #edf1f8 0%, transparent 10%, transparent 90%, #edf1f8 100%),
+    radial-gradient(ellipse 48% 55% at 92% 20%, rgba(55, 48, 163, 0.09), transparent 68%),
+    radial-gradient(ellipse 42% 45% at 8% 82%, rgba(180, 83, 9, 0.07), transparent 65%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='600' viewBox='0 0 900 600'%3E%3Cg fill='none' stroke='%233730a3' stroke-opacity='0.08' stroke-width='1.4'%3E%3Crect x='600' y='35' width='255' height='190' rx='4'/%3E%3Crect x='628' y='62' width='86' height='62'/%3E%3Crect x='734' y='62' width='94' height='62'/%3E%3Crect x='628' y='142' width='200' height='58'/%3E%3Cpath d='M500 90h100M455 155h145M710 225v145l-85 85H350'/%3E%3Ccircle cx='500' cy='90' r='4' fill='%23b45309' fill-opacity='0.22'/%3E%3Ccircle cx='455' cy='155' r='4' fill='%23b45309' fill-opacity='0.22'/%3E%3Ccircle cx='350' cy='455' r='5' fill='%233730a3' fill-opacity='0.22'/%3E%3C/g%3E%3C/svg%3E") right center / cover no-repeat;
   z-index: 0;
 }
 
@@ -268,7 +268,7 @@ code {
   display: block;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.74rem;
-  color: #f59e0b;
+  color: #b45309;
   font-weight: 600;
   letter-spacing: 0.08em;
   margin-bottom: 0.25rem;
@@ -278,16 +278,15 @@ code {
   margin: 0;
   font-size: 1.85rem;
   letter-spacing: -0.02em;
-  color: #f8fafc;
 }
 
 .arch-chip {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.74rem;
   padding: 0.35rem 0.7rem;
-  background: rgba(20, 27, 46, 0.9);
-  border: 1px solid rgba(129, 140, 248, 0.32);
-  color: #a5b4fc;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #cbd5e1;
+  color: #3730a3;
   font-weight: 600;
 }
 
@@ -299,23 +298,23 @@ code {
 }
 
 .arch-card {
-  background: rgba(18, 24, 41, 0.88);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(6px);
-  border: 1px solid rgba(129, 140, 248, 0.22);
-  border-top: 2px solid #818cf8;
+  border: 1px solid #cbd5e1;
+  border-top: 2px solid #3730a3;
   padding: 1.25rem;
 }
 
 .arch-card code {
-  background: rgba(129, 140, 248, 0.15);
-  color: #c7d2fe;
+  background: rgba(55, 48, 163, 0.1);
+  color: #3730a3;
 }
 
 .arch-tag {
   display: block;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.71rem;
-  color: #fbbf24;
+  color: #b45309;
   font-weight: 600;
   margin-bottom: 0.35rem;
 }
@@ -324,13 +323,13 @@ code {
 .arch-panel h3 {
   margin: 0 0 0.5rem;
   font-size: 1.08rem;
-  color: #f8fafc;
+  color: #111827;
 }
 
 .arch-card p {
   margin: 0;
   font-size: 0.9rem;
-  color: #a3b1cc;
+  color: #475569;
 }
 
 .arch-split {
@@ -340,15 +339,15 @@ code {
 }
 
 .arch-panel {
-  background: rgba(18, 24, 41, 0.9);
+  background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(6px);
-  border: 1px solid rgba(129, 140, 248, 0.22);
+  border: 1px solid #cbd5e1;
   padding: 1.3rem;
 }
 
 .arch-pub {
   padding: 0.75rem 0;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+  border-bottom: 1px solid #e2e8f0;
   font-size: 0.88rem;
 }
 
@@ -368,7 +367,7 @@ code {
 .arch-venue {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.72rem;
-  color: #a5b4fc;
+  color: #3730a3;
   font-weight: 600;
 }
 
@@ -376,25 +375,21 @@ code {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.7rem;
   padding: 0.2rem 0.5rem;
-  border: 1px solid rgba(129, 140, 248, 0.35);
-  background: rgba(30, 41, 68, 0.75);
-  color: #e2e8f0;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #1e293b;
   cursor: pointer;
 }
 
 .arch-copy:hover {
-  border-color: #a5b4fc;
-  color: #ffffff;
+  border-color: #3730a3;
+  color: #3730a3;
 }
 
 .arch-pub p {
   margin: 0.2rem 0 0;
-  color: #9fb0cc;
+  color: #475569;
   font-size: 0.83rem;
-}
-
-.arch-pub strong {
-  color: #f1f5f9;
 }
 
 .arch-teach-list {
@@ -402,14 +397,13 @@ code {
   padding: 0;
   margin: 0.5rem 0 0;
   font-size: 0.86rem;
-  color: #cbd5e1;
 }
 
 .arch-teach-list li {
   display: flex;
   gap: 0.6rem;
   padding: 0.48rem 0;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .arch-teach-list li:last-child {
@@ -419,17 +413,17 @@ code {
 .arch-teach-list li span {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.74rem;
-  color: #fbbf24;
+  color: #b45309;
   min-width: 112px;
   font-weight: 600;
 }
 
 /* =========================================================
-   3. ROBOTICS (Dark Telemetry Navy + Custom Wallpaper)
+   3. ROBOTICS (Light Engineering Blueprint & LiDAR Slate)
    ========================================================= */
 .biome-robotics {
-  background-color: #0c131d;
-  color: #e6eff8;
+  background-color: #e8f0f6;
+  color: #0f172a;
 }
 
 .biome-robotics::before {
@@ -437,9 +431,10 @@ code {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to bottom, #0c131d 0%, rgba(12, 19, 29, 0.25) 14%, rgba(12, 19, 29, 0.2) 84%, #0d141e 100%),
-    linear-gradient(to right, rgba(12, 19, 29, 0.78) 0%, rgba(12, 19, 29, 0.42) 55%, rgba(12, 19, 29, 0.18) 100%),
-    url("assets/robotics-bg.jpg") right center / cover no-repeat;
+    linear-gradient(to bottom, #e8f0f6 0%, transparent 12%, transparent 88%, #e8f0f6 100%),
+    radial-gradient(ellipse 46% 52% at 90% 25%, rgba(2, 132, 199, 0.1), transparent 65%),
+    radial-gradient(ellipse 40% 45% at 10% 80%, rgba(217, 119, 6, 0.08), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='480' viewBox='0 0 640 480'%3E%3Cg fill='none' stroke='%230284c7' stroke-opacity='0.1'%3E%3Ccircle cx='520' cy='240' r='70'/%3E%3Ccircle cx='520' cy='240' r='140' stroke-dasharray='6 6'/%3E%3Ccircle cx='520' cy='240' r='210'/%3E%3Cpath d='M520 0v480M240 240h400' stroke-dasharray='4 6'/%3E%3Cpath d='M320 40L520 240L320 440' stroke='%23d97706' stroke-opacity='0.11'/%3E%3C/g%3E%3C/svg%3E") right center / cover no-repeat;
   z-index: 0;
 }
 
@@ -448,7 +443,8 @@ code {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.74rem;
   letter-spacing: 0.08em;
-  color: #f59e0b;
+  color: #b45309;
+  font-weight: 600;
   margin-bottom: 0.3rem;
 }
 
@@ -456,6 +452,7 @@ code {
   margin: 0;
   font-size: 1.85rem;
   letter-spacing: -0.02em;
+  color: #0f172a;
 }
 
 .robo-grid {
@@ -465,17 +462,16 @@ code {
 }
 
 .robo-card {
-  background: rgba(13, 21, 33, 0.82);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border: 1px solid rgba(56, 189, 248, 0.24);
-  border-top: 2px solid #38bdf8;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border: 1px solid #cbd9e6;
+  border-top: 2px solid #0284c7;
   padding: 1.35rem;
 }
 
 .robo-featured {
   grid-column: 1 / -1;
-  border-top-color: #f59e0b;
+  border-top-color: #d97706;
 }
 
 .robo-card-top {
@@ -489,20 +485,20 @@ code {
 .robo-badge {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.72rem;
-  color: #fbbf24;
+  color: #b45309;
   font-weight: 600;
 }
 
 .robo-year {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.72rem;
-  color: #94a3b8;
+  color: #64748b;
 }
 
 .robo-card h3 {
   margin: 0 0 0.7rem;
   font-size: 1.18rem;
-  color: #ffffff;
+  color: #0f172a;
 }
 
 .robo-specs {
@@ -516,19 +512,20 @@ code {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.72rem;
   padding: 0.18rem 0.5rem;
-  background: rgba(56, 189, 248, 0.12);
-  border: 1px solid rgba(56, 189, 248, 0.25);
-  color: #bae6fd;
+  background: rgba(2, 132, 199, 0.08);
+  border: 1px solid rgba(2, 132, 199, 0.22);
+  color: #0369a1;
+  font-weight: 500;
 }
 
 .robo-card p {
   margin: 0;
-  color: #c2d0e0;
+  color: #475569;
   font-size: 0.93rem;
 }
 
 .robo-card strong {
-  color: #ffffff;
+  color: #0f172a;
 }
 
 .robo-links {
@@ -537,38 +534,39 @@ code {
   gap: 1rem;
   margin-top: 1rem;
   padding-top: 0.85rem;
-  border-top: 1px solid rgba(56, 189, 248, 0.2);
+  border-top: 1px solid #e2eaf2;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.8rem;
+  font-weight: 600;
 }
 
 .robo-links a {
-  color: #38bdf8;
+  color: #0284c7;
 }
 
 /* =========================================================
-   4. SKILLS (Brushed Graphite & Steel)
+   4. SKILLS (Cool Alabaster & Steel)
    ========================================================= */
 .biome-skills {
-  background-color: #15181e;
+  background-color: #f2f4f7;
   background-image:
     repeating-linear-gradient(
       135deg,
-      rgba(255, 255, 255, 0.012) 0px,
-      rgba(255, 255, 255, 0.012) 1px,
+      rgba(15, 23, 42, 0.015) 0px,
+      rgba(15, 23, 42, 0.015) 1px,
       transparent 1px,
       transparent 14px
     ),
-    radial-gradient(ellipse 50% 60% at 85% 20%, rgba(96, 165, 250, 0.09), transparent 65%),
-    radial-gradient(ellipse 40% 50% at 12% 80%, rgba(148, 163, 184, 0.06), transparent 60%);
-  color: #e5e7eb;
+    radial-gradient(ellipse 50% 60% at 85% 20%, rgba(37, 99, 235, 0.06), transparent 65%);
+  color: #18181b;
 }
 
 .sk-kicker {
   display: block;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.74rem;
-  color: #60a5fa;
+  color: #2563eb;
+  font-weight: 600;
   letter-spacing: 0.08em;
   margin-bottom: 0.25rem;
 }
@@ -576,7 +574,7 @@ code {
 .biome-skills h2 {
   margin: 0;
   font-size: 1.8rem;
-  color: #f9fafb;
+  color: #0f172a;
 }
 
 .sk-grid {
@@ -586,9 +584,9 @@ code {
 }
 
 .sk-card {
-  background: rgba(25, 29, 37, 0.92);
-  border: 1px solid #2b323f;
-  border-left: 3px solid #60a5fa;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #d8dee6;
+  border-left: 3px solid #2563eb;
   border-radius: 6px;
   padding: 1.25rem;
 }
@@ -597,28 +595,29 @@ code {
   display: block;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.72rem;
-  color: #60a5fa;
+  color: #2563eb;
+  font-weight: 600;
   margin-bottom: 0.35rem;
 }
 
 .sk-card h3 {
   margin: 0 0 0.45rem;
   font-size: 1.06rem;
-  color: #f9fafb;
+  color: #0f172a;
 }
 
 .sk-card p {
   margin: 0;
   font-size: 0.9rem;
-  color: #a6b0bf;
+  color: #475569;
 }
 
 /* =========================================================
-   5. OTHER PROJECTS (Dark Studio Slate + Teal Blueprint)
+   5. OTHER PROJECTS (Light Sage-Mint Studio Blueprint)
    ========================================================= */
 .biome-other {
-  background-color: #12161b;
-  color: #e5e7eb;
+  background-color: #eef5f3;
+  color: #132a27;
 }
 
 .biome-other::before {
@@ -626,11 +625,10 @@ code {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 55% 55% at 86% 80%, rgba(45, 212, 191, 0.09), transparent 65%),
-    radial-gradient(ellipse 45% 45% at 12% 18%, rgba(56, 189, 248, 0.06), transparent 60%),
-    linear-gradient(to right, rgba(45, 212, 191, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(45, 212, 191, 0.03) 1px, transparent 1px);
-  background-size: auto, auto, 44px 44px, 44px 44px;
+    radial-gradient(ellipse 55% 55% at 86% 80%, rgba(13, 148, 136, 0.08), transparent 65%),
+    linear-gradient(to right, rgba(13, 148, 136, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(13, 148, 136, 0.04) 1px, transparent 1px);
+  background-size: auto, 44px 44px, 44px 44px;
   z-index: 0;
 }
 
@@ -638,7 +636,7 @@ code {
   display: block;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.74rem;
-  color: #2dd4bf;
+  color: #0f766e;
   letter-spacing: 0.08em;
   margin-bottom: 0.25rem;
   font-weight: 600;
@@ -647,7 +645,7 @@ code {
 .biome-other h2 {
   margin: 0;
   font-size: 1.8rem;
-  color: #f8fafc;
+  color: #0f2926;
 }
 
 .ot-grid {
@@ -659,21 +657,21 @@ code {
 .ot-card {
   display: flex;
   flex-direction: column;
-  background: rgba(22, 27, 34, 0.92);
-  border: 1px solid #28313d;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #cce0dc;
   border-radius: 6px;
   padding: 1.2rem;
   transition: border-color 0.15s ease;
 }
 
 .ot-card:hover {
-  border-color: rgba(45, 212, 191, 0.45);
+  border-color: #0f766e;
 }
 
 .ot-tag {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.71rem;
-  color: #2dd4bf;
+  color: #0f766e;
   font-weight: 600;
   margin-bottom: 0.35rem;
 }
@@ -681,13 +679,13 @@ code {
 .ot-card h3 {
   margin: 0 0 0.45rem;
   font-size: 1.04rem;
-  color: #f1f5f9;
+  color: #0f2926;
 }
 
 .ot-card p {
   margin: 0;
   font-size: 0.88rem;
-  color: #9ca7b8;
+  color: #46615d;
   flex-grow: 1;
 }
 
@@ -697,35 +695,35 @@ code {
   gap: 0.8rem;
   margin-top: 0.9rem;
   padding-top: 0.75rem;
-  border-top: 1px solid #26303c;
+  border-top: 1px solid #e1eeeb;
   font-size: 0.82rem;
   font-weight: 600;
 }
 
 .ot-links a {
-  color: #5eead4;
+  color: #0f766e;
 }
 
 /* =========================================================
-   6. HOBBIES: ABSTRACT SECTION + HOMELAB / NIER / NATURE BOXES
+   6. HOBBIES: LIGHT ABSTRACT SECTION + HOMELAB / NIER / NATURE BOXES
    ========================================================= */
 .biome-hobbies {
-  background-color: #111118;
-  color: #e7e7ef;
+  background-color: #f3f1f8;
+  color: #1f1d2b;
   padding: 4.5rem 0 4.75rem;
 }
 
-/* Abstract Flowing Geometric Curves & Soft Aura Wallpaper */
+/* Light Abstract Flowing Geometric Curves & Pastel Wash Wallpaper */
 .biome-hobbies::before {
   content: "";
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to bottom, #111118 0%, transparent 14%, transparent 86%, #111118 100%),
-    radial-gradient(ellipse 48% 55% at 14% 25%, rgba(139, 92, 246, 0.13), transparent 65%),
-    radial-gradient(ellipse 46% 52% at 88% 75%, rgba(56, 189, 248, 0.1), transparent 65%),
+    linear-gradient(to bottom, #f3f1f8 0%, transparent 14%, transparent 86%, #f3f1f8 100%),
+    radial-gradient(ellipse 48% 55% at 14% 25%, rgba(124, 58, 237, 0.08), transparent 65%),
+    radial-gradient(ellipse 46% 52% at 88% 75%, rgba(14, 165, 233, 0.08), transparent 65%),
     radial-gradient(ellipse 40% 45% at 52% 50%, rgba(16, 185, 129, 0.06), transparent 70%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 520' preserveAspectRatio='xMidYMid slice'%3E%3Cg fill='none' stroke='%23a78bfa' stroke-opacity='0.12' stroke-width='1.2'%3E%3Cpath d='M-80 390 C 260 190, 520 470, 880 250 S 1320 120, 1520 290'/%3E%3Cpath d='M-80 430 C 290 230, 540 500, 910 280 S 1350 160, 1520 330' stroke='%2338bdf8' stroke-opacity='0.09'/%3E%3Cpath d='M-80 120 C 310 280, 660 40, 1020 220 S 1340 380, 1520 190' stroke='%2334d399' stroke-opacity='0.08'/%3E%3Ccircle cx='1160' cy='140' r='110' stroke-opacity='0.07'/%3E%3Ccircle cx='1160' cy='140' r='175' stroke-dasharray='5 8' stroke-opacity='0.06'/%3E%3Ccircle cx='240' cy='380' r='95' stroke='%2338bdf8' stroke-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E") center / cover no-repeat;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 520' preserveAspectRatio='xMidYMid slice'%3E%3Cg fill='none' stroke='%237c3aed' stroke-opacity='0.11' stroke-width='1.3'%3E%3Cpath d='M-80 390 C 260 190, 520 470, 880 250 S 1320 120, 1520 290'/%3E%3Cpath d='M-80 430 C 290 230, 540 500, 910 280 S 1350 160, 1520 330' stroke='%230284c7' stroke-opacity='0.09'/%3E%3Cpath d='M-80 120 C 310 280, 660 40, 1020 220 S 1340 380, 1520 190' stroke='%23059669' stroke-opacity='0.08'/%3E%3Ccircle cx='1160' cy='140' r='110' stroke-opacity='0.08'/%3E%3Ccircle cx='1160' cy='140' r='175' stroke-dasharray='5 8' stroke-opacity='0.07'/%3E%3Ccircle cx='240' cy='380' r='95' stroke='%230284c7' stroke-opacity='0.08'/%3E%3C/g%3E%3C/svg%3E") center / cover no-repeat;
   z-index: 0;
 }
 
@@ -737,7 +735,8 @@ code {
   display: block;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.74rem;
-  color: #a78bfa;
+  color: #6d28d9;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   margin-bottom: 0.25rem;
@@ -746,12 +745,12 @@ code {
 .biome-hobbies h2 {
   margin: 0 0 0.35rem;
   font-size: 1.85rem;
-  color: #f4f4f8;
+  color: #1a1625;
 }
 
 .hb-sub {
   margin: 0;
-  color: #a5a6bd;
+  color: #555168;
   font-size: 0.95rem;
 }
 
@@ -783,18 +782,18 @@ code {
   margin-bottom: 0;
 }
 
-/* --- Box 1: Networking & Homelab Theme --- */
+/* --- Box 1: Light Networking & Homelab Theme --- */
 .hb-homelab {
-  background-color: rgba(13, 19, 24, 0.95);
+  background-color: #f8fbfc;
   background-image:
-    radial-gradient(rgba(52, 211, 153, 0.1) 1px, transparent 1px),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='260' viewBox='0 0 320 260'%3E%3Cg fill='none' stroke='%2338bdf8' stroke-opacity='0.09' stroke-width='1'%3E%3Cpath d='M20 210 H120 L150 180 H290'/%3E%3Cpath d='M40 235 H160 L190 205 H300' stroke='%2334d399' stroke-opacity='0.1'/%3E%3Ccircle cx='150' cy='180' r='3' fill='%2338bdf8' fill-opacity='0.25'/%3E%3Ccircle cx='190' cy='205' r='3' fill='%2334d399' fill-opacity='0.25'/%3E%3C/g%3E%3C/svg%3E");
+    radial-gradient(rgba(15, 118, 110, 0.1) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='260' viewBox='0 0 320 260'%3E%3Cg fill='none' stroke='%230284c7' stroke-opacity='0.12' stroke-width='1.1'%3E%3Cpath d='M20 210 H120 L150 180 H290'/%3E%3Cpath d='M40 235 H160 L190 205 H300' stroke='%23059669' stroke-opacity='0.12'/%3E%3Ccircle cx='150' cy='180' r='3' fill='%230284c7' fill-opacity='0.25'/%3E%3Ccircle cx='190' cy='205' r='3' fill='%23059669' fill-opacity='0.25'/%3E%3C/g%3E%3C/svg%3E");
   background-size: 20px 20px, cover;
-  border: 1px solid #263542;
-  border-top: 2px solid #34d399;
+  border: 1px solid #cbd9e2;
+  border-top: 2px solid #059669;
   border-radius: 6px;
-  color: #dbe4ec;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+  color: #1e293b;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
 }
 
 .hb-homelab .hb-panel-title {
@@ -802,12 +801,12 @@ code {
   align-items: center;
   justify-content: space-between;
   padding: 0.58rem 1rem;
-  background: rgba(18, 27, 34, 0.96);
-  border-bottom: 1px solid #263542;
+  background: #edf4f7;
+  border-bottom: 1px solid #cbd9e2;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.84rem;
   font-weight: 600;
-  color: #f0f6fa;
+  color: #0f172a;
 }
 
 .rack-leds {
@@ -819,47 +818,44 @@ code {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #34d399;
-  box-shadow: 0 0 6px rgba(52, 211, 153, 0.6);
+  background: #10b981;
   display: block;
 }
 
 .rack-leds i:nth-child(2) {
-  background: #38bdf8;
-  box-shadow: 0 0 6px rgba(56, 189, 248, 0.55);
+  background: #0ea5e9;
 }
 
 .rack-leds i:nth-child(3) {
-  background: #475569;
-  box-shadow: none;
+  background: #94a3b8;
 }
 
 .hb-homelab .hb-panel-body {
-  color: #b0c0cf;
+  color: #334155;
 }
 
 .hb-homelab strong {
-  color: #f1f5f9;
+  color: #0f172a;
 }
 
-/* --- Box 2: Gaming — NieR:Automata / YoRHa Theme --- */
+/* --- Box 2: Gaming — Classic Light NieR:Automata / YoRHa Theme --- */
 .hb-nier {
-  background-color: rgba(34, 32, 27, 0.96);
+  background-color: #dad4bb;
   background-image: repeating-linear-gradient(
     0deg,
-    rgba(218, 212, 187, 0.025) 0px,
-    rgba(218, 212, 187, 0.025) 1px,
+    rgba(69, 65, 56, 0.03) 0px,
+    rgba(69, 65, 56, 0.03) 1px,
     transparent 1px,
     transparent 4px
   );
-  border: 1px solid #9a937d;
-  box-shadow: 5px 5px 0 rgba(218, 212, 187, 0.14);
-  color: #dad4bb;
+  border: 1px solid #454138;
+  box-shadow: 5px 5px 0 rgba(69, 65, 56, 0.16);
+  color: #454138;
 }
 
 .hb-nier .hb-panel-title {
-  background: #dad4bb;
-  color: #2f2c25;
+  background: #454138;
+  color: #dad4bb;
   padding: 0.52rem 0.9rem;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.82rem;
@@ -872,11 +868,11 @@ code {
 }
 
 .hb-nier .hb-panel-body {
-  color: #cfc9b0;
+  color: #454138;
 }
 
 .hb-nier .hb-fav-label {
-  color: #e9e3cc;
+  color: #2f2c25;
   font-weight: 600;
   margin-bottom: 0.45rem;
 }
@@ -901,28 +897,28 @@ code {
   content: "▪";
   position: absolute;
   left: 0;
-  color: #dad4bb;
+  color: #454138;
 }
 
 .hb-nier strong {
-  color: #f6f1dd;
+  color: #2c2923;
 }
 
-/* --- Box 3: Hiking — Nature & Alpine Pine Theme --- */
+/* --- Box 3: Hiking — Light Nature & Alpine Meadow/Pine Theme --- */
 .hb-hiking {
   position: relative;
   overflow: hidden;
-  background-color: #0e1c16;
+  background-color: #eef6f0;
   background-image:
-    radial-gradient(ellipse 70% 55% at 85% 15%, rgba(110, 231, 183, 0.12), transparent 65%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260' preserveAspectRatio='xMidYMax slice'%3E%3Ccircle cx='335' cy='46' r='16' fill='%23d1fae5' fill-opacity='0.12'/%3E%3Cpath d='M0 205 L70 150 L135 188 L215 128 L295 178 L360 142 L400 172 L400 260 L0 260 Z' fill='%2313281f'/%3E%3Cpath d='M0 225 L55 185 L110 212 L175 170 L245 208 L315 175 L400 215 L400 260 L0 260 Z' fill='%230b1611'/%3E%3C/svg%3E");
+    radial-gradient(ellipse 70% 55% at 85% 15%, rgba(16, 185, 129, 0.12), transparent 65%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260' preserveAspectRatio='xMidYMax slice'%3E%3Ccircle cx='335' cy='46' r='18' fill='%23fde68a' fill-opacity='0.45'/%3E%3Cpath d='M0 205 L70 150 L135 188 L215 128 L295 178 L360 142 L400 172 L400 260 L0 260 Z' fill='%23cfe4d6'/%3E%3Cpath d='M0 225 L55 185 L110 212 L175 170 L245 208 L315 175 L400 215 L400 260 L0 260 Z' fill='%23b5d4c0'/%3E%3C/svg%3E");
   background-size: auto, cover;
   background-position: center, center bottom;
-  border: 1px solid rgba(110, 231, 183, 0.28);
-  border-top: 2px solid #6ee7b7;
+  border: 1px solid #b6d6c2;
+  border-top: 2px solid #059669;
   border-radius: 6px;
-  color: #e6f2ec;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+  color: #1a3326;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
 }
 
 .hb-hiking .hb-panel-title {
@@ -930,20 +926,20 @@ code {
   padding: 0.62rem 1.1rem 0.52rem;
   font-size: 1.08rem;
   font-weight: 600;
-  color: #d1fae5;
-  border-bottom: 1px solid rgba(110, 231, 183, 0.2);
+  color: #14532d;
+  border-bottom: 1px solid rgba(20, 83, 45, 0.14);
 }
 
 .hb-hiking .hb-panel-body {
-  color: #bdd4c8;
+  color: #294938;
 }
 
 /* =========================================================
-   7. CONTACT & FOOTER (Warm Obsidian)
+   7. CONTACT & FOOTER (Warm Light Ivory)
    ========================================================= */
 .biome-contact {
-  background: #121316;
-  color: #f0eee9;
+  background: #f8f7f3;
+  color: #1a1f2c;
   padding: 3.25rem 0 4rem;
 }
 
@@ -959,18 +955,18 @@ code {
   font-family: "Source Serif 4", Georgia, serif;
   margin: 0 0 0.35rem;
   font-size: 1.65rem;
-  color: #faf8f4;
+  color: #111827;
 }
 
 .biome-contact p {
   margin: 0;
-  color: #9ca3af;
+  color: #525866;
 }
 
 .site-footer {
-  background: #0b0c0e;
-  border-top: 1px solid #22252d;
-  color: #8b929e;
+  background: #eceae3;
+  border-top: 1px solid #d9d5cb;
+  color: #525866;
   padding: 1.35rem 0;
   font-size: 0.84rem;
 }
