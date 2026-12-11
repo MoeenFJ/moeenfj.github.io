@@ -1,0 +1,952 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 56px;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.62;
+  color: #1a1f2c;
+  background: #f8f7f3;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+code {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.86em;
+  padding: 0.1rem 0.35rem;
+  border-radius: 3px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.biome {
+  padding: 4.25rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.biome-content {
+  position: relative;
+  z-index: 2;
+}
+
+.biome-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* =========================================================
+   Organic Fractal Gradient Transitions Between Biomes
+   ========================================================= */
+.fractal-bridge {
+  width: 100%;
+  height: 140px;
+  overflow: hidden;
+  line-height: 0;
+  pointer-events: none;
+  margin: -1px 0;
+}
+
+.fractal-bridge svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================================================
+   Sticky Navigation Bar
+   ========================================================= */
+.biome-nav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(20, 22, 26, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #f4f4f5;
+}
+
+.biome-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 54px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: #f4f4f5;
+  letter-spacing: -0.01em;
+}
+
+.brand:hover {
+  text-decoration: none;
+}
+
+.biome-links {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.biome-link {
+  font-size: 0.81rem;
+  font-weight: 500;
+  color: #a1a1aa;
+  padding: 0.32rem 0.65rem;
+  border-radius: 5px;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.biome-link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+  text-decoration: none;
+}
+
+.biome-link.active {
+  color: #18181b;
+  background: #f4f4f5;
+  font-weight: 600;
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem;
+}
+
+.nav-toggle span {
+  width: 20px;
+  height: 2px;
+  background: #f4f4f5;
+  display: block;
+}
+
+/* =========================================================
+   1. OVERVIEW (Professions + Academic)
+   ========================================================= */
+.biome-overview {
+  background-color: #f8f7f3;
+  background-image:
+    radial-gradient(ellipse 75% 60% at 88% 12%, rgba(30, 58, 138, 0.065), transparent 65%),
+    radial-gradient(ellipse 60% 50% at 10% 85%, rgba(180, 150, 95, 0.06), transparent 60%);
+  color: #1a1f2c;
+  padding: 4.75rem 0 3.75rem;
+}
+
+.ov-kicker {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1e3a8a;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.biome-overview h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  margin: 0 0 0.3rem;
+  font-size: clamp(2rem, 4.5vw, 3.1rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.ov-alias {
+  margin: 0 0 1.15rem;
+  color: #525866;
+  font-size: 1rem;
+}
+
+.ov-lead {
+  margin: 0 0 1.75rem;
+  font-size: 1.1rem;
+  color: #3f4654;
+  max-width: 720px;
+}
+
+.ov-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2.5rem;
+}
+
+.ov-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.55rem 1.05rem;
+  border-radius: 5px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  border: 1px solid #d0cbc0;
+  background: #ffffff;
+  color: #1a1f2c;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.ov-btn:hover {
+  border-color: #1e3a8a;
+  text-decoration: none;
+}
+
+.ov-btn-primary {
+  background: #1e3a8a;
+  border-color: #1e3a8a;
+  color: #ffffff;
+}
+
+.ov-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.ov-subheading {
+  font-family: "Source Serif 4", Georgia, serif;
+  margin: 0 0 0.9rem;
+  font-size: 1.3rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid #dfdacf;
+}
+
+.ov-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.ov-card {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #dfdacf;
+  padding: 1.05rem 1.15rem;
+  border-radius: 5px;
+}
+
+.ov-card-accent {
+  border-left: 3px solid #1e3a8a;
+}
+
+.ov-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.ov-card h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.ov-tag {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+.ov-org {
+  margin: 0 0 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.ov-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #525866;
+}
+
+/* =========================================================
+   2. COMPUTER ARCHITECTURE (Silicon Cleanroom Theme)
+   ========================================================= */
+.biome-arch {
+  background-color: #eef2f7;
+  color: #111827;
+}
+
+.biome-arch::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, #eef2f7 0%, transparent 10%, transparent 90%, #eef2f7 100%),
+    radial-gradient(ellipse 48% 55% at 92% 20%, rgba(55, 48, 163, 0.11), transparent 68%),
+    radial-gradient(ellipse 42% 45% at 8% 82%, rgba(180, 83, 9, 0.09), transparent 65%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='600' viewBox='0 0 900 600'%3E%3Cg fill='none' stroke='%233730a3' stroke-opacity='0.07' stroke-width='1.5'%3E%3Crect x='620' y='40' width='240' height='180' rx='4'/%3E%3Crect x='645' y='65' width='80' height='60'/%3E%3Crect x='745' y='65' width='90' height='60'/%3E%3Crect x='645' y='140' width='190' height='55'/%3E%3Cpath d='M520 90h100M480 150h140M700 220v140l-80 80H360'/%3E%3Ccircle cx='520' cy='90' r='4' fill='%23b45309' fill-opacity='0.22'/%3E%3Ccircle cx='480' cy='150' r='4' fill='%23b45309' fill-opacity='0.22'/%3E%3Ccircle cx='360' cy='440' r='5' fill='%233730a3' fill-opacity='0.22'/%3E%3C/g%3E%3C/svg%3E") right center / cover no-repeat;
+  z-index: 0;
+}
+
+.arch-kicker {
+  display: block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  color: #b45309;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.25rem;
+}
+
+.biome-arch h2 {
+  margin: 0;
+  font-size: 1.85rem;
+  letter-spacing: -0.02em;
+}
+
+.arch-chip {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  padding: 0.35rem 0.7rem;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #cbd5e1;
+  color: #3730a3;
+  font-weight: 600;
+}
+
+.arch-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.arch-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(6px);
+  border: 1px solid #cbd5e1;
+  border-left: 3px solid #3730a3;
+  padding: 1.25rem;
+}
+
+.arch-card code {
+  background: rgba(55, 48, 163, 0.1);
+  color: #3730a3;
+}
+
+.arch-tag {
+  display: block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.71rem;
+  color: #b45309;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.arch-card h3,
+.arch-panel h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.08rem;
+}
+
+.arch-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.arch-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 0.85rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.arch-links a {
+  color: #3730a3;
+}
+
+.arch-split {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 1.1rem;
+}
+
+.arch-panel {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border: 1px solid #cbd5e1;
+  padding: 1.3rem;
+}
+
+.arch-pub {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.88rem;
+}
+
+.arch-pub:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.arch-pub-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.arch-venue {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  color: #3730a3;
+  font-weight: 600;
+}
+
+.arch-copy {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+.arch-copy:hover {
+  border-color: #3730a3;
+  color: #3730a3;
+}
+
+.arch-pub p {
+  margin: 0.2rem 0 0;
+  color: #475569;
+  font-size: 0.83rem;
+}
+
+.arch-teach-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+  font-size: 0.86rem;
+}
+
+.arch-teach-list li {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.arch-teach-list li:last-child {
+  border-bottom: none;
+}
+
+.arch-teach-list li span {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  color: #b45309;
+  min-width: 112px;
+  font-weight: 600;
+}
+
+/* =========================================================
+   3. ROBOTICS (Generated Robotics Wallpaper)
+   ========================================================= */
+.biome-robotics {
+  background-color: #0c131d;
+  color: #e6eff8;
+}
+
+.biome-robotics::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, #0c131d 0%, rgba(12, 19, 29, 0.25) 14%, rgba(12, 19, 29, 0.2) 84%, #0d141e 100%),
+    linear-gradient(to right, rgba(12, 19, 29, 0.78) 0%, rgba(12, 19, 29, 0.42) 55%, rgba(12, 19, 29, 0.18) 100%),
+    url("assets/robotics-bg.jpg") right center / cover no-repeat;
+  z-index: 0;
+}
+
+.robo-kicker {
+  display: block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  color: #f59e0b;
+  margin-bottom: 0.3rem;
+}
+
+.biome-robotics h2 {
+  margin: 0;
+  font-size: 1.85rem;
+  letter-spacing: -0.02em;
+}
+
+.robo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.robo-card {
+  background: rgba(13, 21, 33, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  border-top: 2px solid #38bdf8;
+  padding: 1.35rem;
+}
+
+.robo-featured {
+  grid-column: 1 / -1;
+  border-top-color: #f59e0b;
+}
+
+.robo-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.robo-badge {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  color: #fbbf24;
+  font-weight: 600;
+}
+
+.robo-year {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  color: #94a3b8;
+}
+
+.robo-card h3 {
+  margin: 0 0 0.7rem;
+  font-size: 1.18rem;
+  color: #ffffff;
+}
+
+.robo-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.9rem;
+}
+
+.robo-specs span {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  padding: 0.18rem 0.5rem;
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  color: #bae6fd;
+}
+
+.robo-card p {
+  margin: 0;
+  color: #c2d0e0;
+  font-size: 0.93rem;
+}
+
+.robo-card strong {
+  color: #ffffff;
+}
+
+.robo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(56, 189, 248, 0.2);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+}
+
+.robo-links a {
+  color: #38bdf8;
+}
+
+/* =========================================================
+   4. SKILLS (Dark Technical Slate)
+   ========================================================= */
+.biome-skills {
+  background-color: #171a20;
+  background-image:
+    radial-gradient(ellipse 50% 60% at 85% 20%, rgba(96, 165, 250, 0.08), transparent 65%),
+    radial-gradient(ellipse 40% 50% at 12% 80%, rgba(52, 211, 153, 0.06), transparent 60%);
+  color: #e5e7eb;
+}
+
+.sk-kicker {
+  display: block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  color: #60a5fa;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.25rem;
+}
+
+.biome-skills h2 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.sk-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.sk-card {
+  background: rgba(27, 31, 39, 0.9);
+  border: 1px solid #2b323f;
+  border-radius: 6px;
+  padding: 1.25rem;
+}
+
+.sk-label {
+  display: block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  color: #60a5fa;
+  margin-bottom: 0.35rem;
+}
+
+.sk-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.06rem;
+  color: #f9fafb;
+}
+
+.sk-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #a6b0bf;
+}
+
+/* =========================================================
+   5. OTHER PROJECTS (Clean Crisp Light Studio)
+   ========================================================= */
+.biome-other {
+  background-color: #f2f3f5;
+  background-image:
+    radial-gradient(ellipse 60% 50% at 85% 85%, rgba(59, 105, 152, 0.06), transparent 60%);
+  color: #18181b;
+}
+
+.ot-kicker {
+  display: block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  color: #3b6998;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.biome-other h2 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.ot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.1rem;
+}
+
+.ot-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #d9dce2;
+  border-radius: 6px;
+  padding: 1.2rem;
+}
+
+.ot-tag {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.71rem;
+  color: #3b6998;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.ot-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.04rem;
+}
+
+.ot-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #52525b;
+  flex-grow: 1;
+}
+
+.ot-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #eceef2;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.ot-links a {
+  color: #3b6998;
+}
+
+/* =========================================================
+   6. HOBBIES (NieR:Automata Visual Theme & Wallpaper)
+   ========================================================= */
+.biome-hobbies {
+  background-color: #d5cab4;
+  color: #454138;
+  padding: 4.5rem 0 4.5rem;
+}
+
+.biome-hobbies::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, #d5cab4 0%, rgba(213, 202, 180, 0.16) 14%, rgba(201, 195, 171, 0.1) 85%, #c9c3ab 100%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(69, 65, 56, 0.025) 0px,
+      rgba(69, 65, 56, 0.025) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    url("assets/yorha-bg.jpg") center bottom / cover no-repeat;
+  z-index: 0;
+}
+
+.hb-header {
+  margin-bottom: 1.75rem;
+}
+
+.hb-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: #454138;
+  color: #dad4bb;
+  padding: 0.45rem 0.85rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.76rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.biome-hobbies h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.85rem;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+}
+
+.hb-sub {
+  margin: 0;
+  color: #565044;
+  font-size: 0.95rem;
+}
+
+.hb-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.hb-panel {
+  background: rgba(226, 220, 198, 0.86);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid #454138;
+  box-shadow: 4px 4px 0 rgba(69, 65, 56, 0.18);
+  display: flex;
+  flex-direction: column;
+}
+
+.hb-panel-title {
+  background: #454138;
+  color: #dad4bb;
+  padding: 0.48rem 0.85rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+}
+
+.hb-panel-body {
+  padding: 1rem 1.05rem;
+  font-size: 0.89rem;
+}
+
+.hb-panel-body p {
+  margin: 0 0 0.75rem;
+}
+
+.hb-panel-body p:last-child {
+  margin-bottom: 0;
+}
+
+.hb-fav-label {
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+}
+
+.hb-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hb-list li {
+  margin-bottom: 0.55rem;
+  padding-left: 0.9rem;
+  position: relative;
+}
+
+.hb-list li:last-child {
+  margin-bottom: 0;
+}
+
+.hb-list li::before {
+  content: "▪";
+  position: absolute;
+  left: 0;
+  color: #454138;
+}
+
+/* =========================================================
+   7. CONTACT & FOOTER
+   ========================================================= */
+.biome-contact {
+  background: #f8f7f3;
+  color: #1a1f2c;
+  padding: 3.25rem 0 4rem;
+}
+
+.contact-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.biome-contact h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  margin: 0 0 0.35rem;
+  font-size: 1.65rem;
+}
+
+.biome-contact p {
+  margin: 0;
+  color: #525866;
+}
+
+.site-footer {
+  background: #18181b;
+  color: #a1a1aa;
+  padding: 1.35rem 0;
+  font-size: 0.84rem;
+}
+
+.footer-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width: 900px) {
+  .ov-split,
+  .arch-split,
+  .ot-grid,
+  .hb-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .fractal-bridge {
+    height: 90px;
+  }
+
+  .arch-grid,
+  .robo-grid,
+  .sk-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .biome-links {
+    display: none;
+    position: absolute;
+    top: 54px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.85rem 1.25rem;
+    background: #18181b;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .biome-links.open {
+    display: flex;
+  }
+}

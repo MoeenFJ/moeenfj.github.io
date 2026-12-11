@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moeen Farhadi — Portfolio</title>
+  <meta
+    name="description"
+    content="Mohammad Moeen Farhadi Jahroodi (Moeen Farhadi) — Computer Architecture, Robotics, Embedded Systems, Skills, Projects, and Hobbies."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Shared SVG Fractal Turbulence Filters for Organic Biome Transitions -->
+  <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+    <defs>
+      <filter id="fractal-dissolve-a" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.045" numOctaves="4" seed="11" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="52" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+      <filter id="fractal-dissolve-b" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.015 0.05" numOctaves="4" seed="27" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="48" xChannelSelector="G" yChannelSelector="B" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Sticky Navigation -->
+  <header class="biome-nav-bar">
+    <div class="container biome-nav-inner">
+      <a href="#overview" class="brand">Moeen Farhadi</a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="biome-links" id="biome-links" aria-label="Sections">
+        <a href="#overview" class="biome-link active" data-biome="overview">Overview</a>
+        <a href="#architecture" class="biome-link" data-biome="architecture">Computer Architecture</a>
+        <a href="#robotics" class="biome-link" data-biome="robotics">Robotics</a>
+        <a href="#skills" class="biome-link" data-biome="skills">Skills</a>
+        <a href="#other-projects" class="biome-link" data-biome="other-projects">Other Projects</a>
+        <a href="#hobbies" class="biome-link" data-biome="hobbies">Hobbies</a>
+        <a href="#contact" class="biome-link" data-biome="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================
+         1. OVERVIEW (Professions + Academic)
+         ===================================================== -->
+    <section id="overview" class="biome biome-overview" data-biome-section="overview">
+      <div class="container biome-content">
+        <div class="ov-kicker">Tehran, Iran · Computer Architecture · Embedded Systems · Robotics</div>
+        <h1>Mohammad Moeen Farhadi Jahroodi</h1>
+        <p class="ov-alias">Goes by <strong>Moeen Farhadi</strong></p>
+
+        <p class="ov-lead">
+          Computer architecture and embedded systems engineer working across the full stack—from
+          <strong>RISC-V RTL, SystemC virtual platforms, and FPGA/ASIC flows</strong> to
+          <strong>Embedded Linux, quantized Edge AI, and autonomous robotics</strong>.
+        </p>
+
+        <div class="ov-actions">
+          <a href="https://github.com/MoeenFJ" target="_blank" rel="noopener noreferrer" class="ov-btn ov-btn-primary">GitHub ↗</a>
+          <a href="https://linkedin.com/in/moeenfj" target="_blank" rel="noopener noreferrer" class="ov-btn">LinkedIn ↗</a>
+          <a href="mailto:moeenfarhadi@gmail.com" class="ov-btn">Email</a>
+        </div>
+
+        <div class="ov-split">
+          <!-- Professions -->
+          <div class="ov-block">
+            <h2 class="ov-subheading">Professions</h2>
+            <div class="ov-list">
+              <article class="ov-card">
+                <div class="ov-card-head">
+                  <h3>Co-Founder — Robotics Venture</h3>
+                  <span class="ov-tag">Ongoing</span>
+                </div>
+                <p>Co-founding a robotics company focused on sports robotics and autonomous solar panel cleaning robots.</p>
+              </article>
+
+              <article class="ov-card">
+                <div class="ov-card-head">
+                  <h3>Researcher — CAD Laboratory</h3>
+                  <span class="ov-tag">2023 – Present</span>
+                </div>
+                <p>Working under Prof. Zainalabedin Navabi on RISC-V processors, IEEE-754 FPU design, secure smart card SoCs, SystemC ESL platforms, and ML accelerators.</p>
+              </article>
+
+              <article class="ov-card">
+                <div class="ov-card-head">
+                  <h3>Lab Mentor &amp; Control Engineer — Robotics Lab / ESLab</h3>
+                  <span class="ov-tag">2024 – Present</span>
+                </div>
+                <p>Mentoring incoming students in robotics, electronics, CAD, and 3D printing; electrical &amp; FreeRTOS firmware lead for autonomous sports robotics.</p>
+              </article>
+
+              <article class="ov-card">
+                <div class="ov-card-head">
+                  <h3>Teaching Assistant &amp; Instructor</h3>
+                  <span class="ov-tag">7 Courses · UT</span>
+                </div>
+                <p>TA and lab instructor across FPGA Embedded Design, ESL Design, OOP Circuit Modeling, Digital Logic, and Hardware Hobby Labs.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Academic -->
+          <div class="ov-block">
+            <h2 class="ov-subheading">Academic</h2>
+            <div class="ov-list">
+              <article class="ov-card ov-card-accent">
+                <div class="ov-card-head">
+                  <h3>M.Sc. in Computer Engineering — Computer Architecture</h3>
+                  <span class="ov-tag">Sept 2026 – Present</span>
+                </div>
+                <p class="ov-org">University of Tehran · Tehran, Iran</p>
+                <p>Selected Coursework: Advanced Computer Architecture, Distributed Machine Learning.</p>
+              </article>
+
+              <article class="ov-card ov-card-accent">
+                <div class="ov-card-head">
+                  <h3>B.Sc. in Engineering Science — Digital Systems</h3>
+                  <span class="ov-tag">Sept 2021 – July 2026</span>
+                </div>
+                <p class="ov-org">University of Tehran · GPA: 17.10 / 20.00 (3.54 / 4.00)</p>
+                <p>
+                  <strong>Bachelor's Thesis:</strong>
+                  <em>System Design and Implementation of a Low-Cost 1/10th Scale Autonomous Vehicle</em> (Advisor: Dr. Ehsan Maani Miandoab).
+                </p>
+              </article>
+
+              <article class="ov-card">
+                <div class="ov-card-head">
+                  <h3>Research Interests &amp; Languages</h3>
+                </div>
+                <p>
+                  <strong>Interests:</strong> Embedded Systems &amp; Edge AI, Computer Architecture &amp; HW/SW Co-Design, Autonomous Robotics &amp; Control.<br />
+                  <strong>Languages:</strong> Persian (Native), English (IELTS Academic 8.0, min band 7.0), Japanese (Beginner).
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fractal Transition: Overview -> Computer Architecture -->
+    <div class="fractal-bridge" style="--from:#f8f7f3; --to:#eef2f7;" aria-hidden="true">
+      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
+        <rect width="1440" height="150" fill="var(--from)" />
+        <g filter="url(#fractal-dissolve-a)">
+          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.3" />
+          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.6" />
+          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
+        </g>
+        <rect y="138" width="1440" height="20" fill="var(--to)" />
+      </svg>
+    </div>
+
+    <!-- =====================================================
+         2. COMPUTER ARCHITECTURE
+         ===================================================== -->
+    <section id="architecture" class="biome biome-arch" data-biome-section="architecture">
+      <div class="container biome-content">
+        <div class="biome-head">
+          <div>
+            <span class="arch-kicker">RTL, SoC Modeling &amp; Research</span>
+            <h2>Computer Architecture</h2>
+          </div>
+          <span class="arch-chip">CAD Laboratory · University of Tehran</span>
+        </div>
+
+        <div class="arch-grid">
+          <article class="arch-card">
+            <span class="arch-tag">RV32IF · Altera Cyclone IV · 2023–2024</span>
+            <h3>IEEE-754 Floating-Point Unit (FPU) for RISC-V (AFTAB)</h3>
+            <p>
+              Designed, modeled, and synthesized a single-precision floating-point accelerator adhering to the RISC-V <code>F</code> ISA extension for the CAD Lab's AFTAB processor. Implemented datapaths for FMA, addition, multiplication, iterative SQRT, IEEE-754 rounding modes, CSRs, and exception flags; verified in ModelSim and validated on an Altera Cyclone IV FPGA.
+            </p>
+          </article>
+
+          <article class="arch-card">
+            <span class="arch-tag">Stripped RISC-V · 2024–2025</span>
+            <h3>Secure Smart Card SoC &amp; Embedded Java Card VM</h3>
+            <p>
+              Designed and integrated UART and hardware CRC-16/32 units for a lightweight secure microcontroller derived from a stripped-down RISC-V core, verified via FPGA prototyping.
+            </p>
+          </article>
+
+          <article class="arch-card">
+            <span class="arch-tag">SystemC ESL · 16-bit SAYAC · 2025</span>
+            <h3>Virtual Platform &amp; Multiprocessor Shared Bus</h3>
+            <p>
+              Modeled a cycle-accurate virtual platform in SystemC based on the 16-bit SAYAC core. Architected a parameterized Avalon-inspired multi-master/multi-slave split-transaction bus (queue-based priority &amp; round-robin arbitration) and integrated a Matrix Multiplication Accelerator to profile contention and bandwidth saturation.
+            </p>
+          </article>
+        </div>
+
+        <div class="arch-split">
+          <div class="arch-panel">
+            <span class="arch-tag">Peer-Reviewed &amp; Accepted</span>
+            <h3>Publications</h3>
+            <div class="arch-pub">
+              <div class="arch-pub-head">
+                <span class="arch-venue">Accepted · 2026</span>
+                <button class="arch-copy" data-bib="@article{yahyapour2026hybrid, title={A Hardware Scheduler and Task Dispatcher Forming a Hybrid ML Accelerator}, year={2026}}">Copy BibTeX</button>
+              </div>
+              <strong>A Hardware Scheduler and Task Dispatcher Forming a Hybrid ML Accelerator</strong>
+              <p>M. Yahyapour, T. Sarpoolaki, S. Eskandari, M. Khoshroo, M. Sanjari, F. Misaghi, <strong>M. M. Farhadi Jahroodi</strong>, A. Nahvy, E. Akbari, Z. Navabi</p>
+            </div>
+            <div class="arch-pub">
+              <div class="arch-pub-head">
+                <span class="arch-venue">IEEE ISSCS 2025 · First Author</span>
+                <button class="arch-copy" data-bib="@inproceedings{farhadi2025tennis_electrical, title={Novel Autonomous Tennis Ball Shooter Robot: Electrical Design and Control}, booktitle={IEEE ISSCS}, year={2025}}">Copy BibTeX</button>
+              </div>
+              <strong>Novel Autonomous Tennis Ball Shooter Robot: Electrical Design and Control</strong>
+              <p><strong>M. M. Farhadi Jahroodi</strong>, S. M. Mirshabani, M. Fallah Pour, B. Raissian, E. Maani Miandoab, S. Mozaffari, S. Alirezaee · Iasi, Romania</p>
+            </div>
+            <div class="arch-pub">
+              <div class="arch-pub-head">
+                <span class="arch-venue">RSI ICRoM 2024 · Co-First Author</span>
+                <button class="arch-copy" data-bib="@inproceedings{mirshabani2024tennis_mechanical, title={Novel Autonomous Tennis Ball Shooter Robot: Design and Mechanical Analysis}, booktitle={RSI ICRoM}, year={2024}}">Copy BibTeX</button>
+              </div>
+              <strong>Novel Autonomous Tennis Ball Shooter Robot: Design and Mechanical Analysis</strong>
+              <p>S. M. Mirshabani*, <strong>M. M. Farhadi Jahroodi*</strong>, M. Fallah Pour, A. Ejtehadi, B. Raissian, E. Maani Miandoab · Tehran, Iran</p>
+            </div>
+          </div>
+
+          <div class="arch-panel">
+            <span class="arch-tag">University of Tehran · 6 Courses</span>
+            <h3>Teaching Experience</h3>
+            <ul class="arch-teach-list">
+              <li><span>TA · 2025–2026</span> FPGA-Based Embedded System Design (ECE)</li>
+              <li><span>TA · 2024–2025</span> Electronic System Level (ESL) Design (ECE)</li>
+              <li><span>TA · 2025</span> Object-Oriented Modeling of Electronic Circuits (ECE)</li>
+              <li><span>Inst · 2024–2025</span> Hardware &amp; Embedded Systems Hobby Lab</li>
+              <li><span>TA · 2023–</span> Digital Logic Design &amp; Lab (ECE)</li>
+              <li><span>TA · 2024</span> Advanced Programming in C++</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fractal Transition: Computer Architecture -> Robotics -->
+    <div class="fractal-bridge" style="--from:#eef2f7; --to:#0c131d;" aria-hidden="true">
+      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
+        <rect width="1440" height="150" fill="var(--from)" />
+        <g filter="url(#fractal-dissolve-b)">
+          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.3" />
+          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.6" />
+          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
+        </g>
+        <rect y="138" width="1440" height="20" fill="var(--to)" />
+      </svg>
+    </div>
+
+    <!-- =====================================================
+         3. ROBOTICS
+         ===================================================== -->
+    <section id="robotics" class="biome biome-robotics" data-biome-section="robotics">
+      <div class="container biome-content">
+        <div class="biome-head">
+          <div>
+            <span class="robo-kicker">Autonomous Vehicles, Sports Robots &amp; Embedded AI</span>
+            <h2>Robotics</h2>
+          </div>
+        </div>
+
+        <div class="robo-grid">
+          <article class="robo-card robo-featured">
+            <div class="robo-card-top">
+              <span class="robo-badge">B.Sc. Thesis · 19.7 / 20</span>
+              <span class="robo-year">2025 – 2026</span>
+            </div>
+            <h3>Full-Stack Low-Cost 1/10th Scale Autonomous Vehicle &amp; BAVS</h3>
+            <div class="robo-specs">
+              <span>211k params</span>
+              <span>0.94 avg Dice</span>
+              <span>395 KB INT8</span>
+              <span>RV1103 + ESP32</span>
+              <span>AS5600 Encoder</span>
+            </div>
+            <p>
+              End-to-end autonomous driving platform spanning custom simulation, perception, planning, and embedded deployment. Built <strong>BAVS</strong> in Godot 4 with a C++ GStreamer extension streaming virtual frames via Linux shared-memory IPC, a 5-stage autonomy pipeline (BEV inverse homography, Hybrid STDC CNN, Frenet-frame planner, speed-adaptive PID), and zero-copy RKMPI C++ execution on a Rockchip RV1103 (Luckfox Pico Plus, 0.5 TOPS NPU) interfacing over UART with an ESP32 Super Mini ECU.
+            </p>
+            <div class="robo-links">
+              <a href="https://github.com/MoeenFJ/Bachelor-s-project" target="_blank" rel="noopener noreferrer">Thesis Repo ↗</a>
+              <a href="https://github.com/MoeenFJ/AVS" target="_blank" rel="noopener noreferrer">AVS Sim ↗</a>
+              <a href="https://github.com/MoeenFJ/Godot-GStreamer-Camera" target="_blank" rel="noopener noreferrer">GStreamer Ext ↗</a>
+            </div>
+          </article>
+
+          <article class="robo-card">
+            <div class="robo-card-top">
+              <span class="robo-badge">ESLab · IEEE ISSCS &amp; ICRoM</span>
+              <span class="robo-year">2024 – 2025</span>
+            </div>
+            <h3>Autonomous Tennis Ball Shooter Robot</h3>
+            <div class="robo-specs">
+              <span>RP2040 Dual-Core</span>
+              <span>FreeRTOS</span>
+              <span>2-Layer PCB</span>
+              <span>X-Drive &amp; Pan-Tilt</span>
+            </div>
+            <p>
+              2-DOF autonomous sports robot with dual high-speed rotating disc launchers, omni-directional X-drive wheels, stepper pan-tilt, custom 2-layer Altium PCB (buck regulators, H-bridges, optoisolators, protection circuits), multi-threaded FreeRTOS firmware, and an async embedded HTTP server for wireless calibration and live diagnostics.
+            </p>
+          </article>
+
+          <article class="robo-card">
+            <div class="robo-card-top">
+              <span class="robo-badge">Startup &amp; Mechanical Prototyping</span>
+              <span class="robo-year">Ongoing</span>
+            </div>
+            <h3>Solar Cleaning &amp; Sports Robotics Venture</h3>
+            <div class="robo-specs">
+              <span>Co-Founder</span>
+              <span>FreeCAD</span>
+              <span>Creality K1 Max</span>
+              <span>Klipper / Mainsail</span>
+            </div>
+            <p>
+              Co-founding a robotics company focused on sports and autonomous solar panel cleaning robots. Designing custom mechanical assemblies in FreeCAD, manufacturing parts on a Creality K1 Max running Klipper and Mainsail, and mentoring students in the robotics &amp; control lab.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fractal Transition: Robotics -> Skills -->
+    <div class="fractal-bridge" style="--from:#0d141e; --to:#171a20;" aria-hidden="true">
+      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
+        <rect width="1440" height="150" fill="var(--from)" />
+        <g filter="url(#fractal-dissolve-a)">
+          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.32" />
+          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.65" />
+          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
+        </g>
+        <rect y="138" width="1440" height="20" fill="var(--to)" />
+      </svg>
+    </div>
+
+    <!-- =====================================================
+         4. SKILLS
+         ===================================================== -->
+    <section id="skills" class="biome biome-skills" data-biome-section="skills">
+      <div class="container biome-content">
+        <div class="biome-head">
+          <div>
+            <span class="sk-kicker">Technical Matrix</span>
+            <h2>Skills</h2>
+          </div>
+        </div>
+
+        <div class="sk-grid">
+          <div class="sk-card">
+            <span class="sk-label">Hardware Design &amp; EDA</span>
+            <h3>Silicon, RTL &amp; PCB</h3>
+            <p>
+              SystemC, Verilog, SystemVerilog, Chisel, VHDL, Synopsys Design Compiler, Cadence Innovus, ModelSim / QuestaSim, Intel Quartus Prime, Xilinx Vivado, KiCad.
+            </p>
+          </div>
+
+          <div class="sk-card">
+            <span class="sk-label">Processor &amp; Embedded</span>
+            <h3>Architecture, MCUs &amp; RTOS</h3>
+            <p>
+              RISC-V (RV32I/F), ARM Cortex-M (RP2040 / Pico 2 W), Rockchip RV1103 (NPU / RKMPI), ESP32-C3 / ESP8266, FreeRTOS, Embedded Linux, Device Drivers, Zero-Copy IPC, UART / SPI / I2C / CSI, ASIC &amp; FPGA Flows.
+            </p>
+          </div>
+
+          <div class="sk-card">
+            <span class="sk-label">Programming &amp; Systems</span>
+            <h3>Languages &amp; Infrastructure</h3>
+            <p>
+              C, C++ (C++17/20), Python, Rust, C#, CUDA, OpenMP, Assembly (RISC-V / x86), Linux, Git, Docker, Proxmox, Bash scripting, LaTeX.
+            </p>
+          </div>
+
+          <div class="sk-card">
+            <span class="sk-label">AI, Vision &amp; Prototyping</span>
+            <h3>Edge AI, Simulation &amp; CAD</h3>
+            <p>
+              PyTorch, ONNX, RKNN-Toolkit2 (INT8), OpenCV Mobile, Eigen, GStreamer, Godot 4 (C++ GDExtensions), FreeCAD, Klipper / Mainsail.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fractal Transition: Skills -> Other Projects -->
+    <div class="fractal-bridge" style="--from:#171a20; --to:#f2f3f5;" aria-hidden="true">
+      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
+        <rect width="1440" height="150" fill="var(--from)" />
+        <g filter="url(#fractal-dissolve-b)">
+          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.3" />
+          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.6" />
+          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
+        </g>
+        <rect y="138" width="1440" height="20" fill="var(--to)" />
+      </svg>
+    </div>
+
+    <!-- =====================================================
+         5. OTHER PROJECTS
+         ===================================================== -->
+    <section id="other-projects" class="biome biome-other" data-biome-section="other-projects">
+      <div class="container biome-content">
+        <div class="biome-head">
+          <div>
+            <span class="ot-kicker">Open Source &amp; Explorations</span>
+            <h2>Other Projects</h2>
+          </div>
+        </div>
+
+        <div class="ot-grid">
+          <article class="ot-card">
+            <span class="ot-tag">Sensors &amp; Optical</span>
+            <h3>DIY LiDAR</h3>
+            <p>Custom hardware and software exploration for low-cost optical rangefinding and LiDAR scanning.</p>
+            <div class="ot-links">
+              <a href="https://github.com/MoeenFJ/DIY-LiDAR" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="ot-card">
+            <span class="ot-tag">Computer Vision &amp; VR</span>
+            <h3>Multi-Camera 3D Tracking</h3>
+            <p>Outside-in 3D spatial tracking using a PS Move-inspired multi-camera method for VR applications.</p>
+            <div class="ot-links">
+              <a href="https://github.com/MoeenFJ/Multi-Camera-3D-Tracking" target="_blank" rel="noopener noreferrer">Multi-Camera ↗</a>
+            </div>
+          </article>
+
+          <article class="ot-card">
+            <span class="ot-tag">Emulation &amp; RP2040</span>
+            <h3>PicoSFC &amp; SFC Emulation</h3>
+            <p>C++ Super Famicom (SFC) emulation experiments and microcontroller port targeting the Raspberry Pi Pico.</p>
+            <div class="ot-links">
+              <a href="https://github.com/MoeenFJ/PicoSFC" target="_blank" rel="noopener noreferrer">PicoSFC ↗</a>
+              <a href="https://github.com/MoeenFJ/My-Take-on-SFC" target="_blank" rel="noopener noreferrer">My-Take-on-SFC ↗</a>
+            </div>
+          </article>
+
+          <article class="ot-card">
+            <span class="ot-tag">Embedded Verilog</span>
+            <h3>E-Paper Price Tag System</h3>
+            <p>Core-based embedded system design in Verilog driving low-power e-paper price tag displays.</p>
+            <div class="ot-links">
+              <a href="https://github.com/MoeenFJ/EPaper-Price-Tag-Embedded-System" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="ot-card">
+            <span class="ot-tag">Linux &amp; Utilities</span>
+            <h3>System &amp; Desktop Utilities</h3>
+            <p>Arch Linux PKGBUILDs, a C# Codeforces contest reminder, and a Python RGB controller for the Aula H510.</p>
+            <div class="ot-links">
+              <a href="https://github.com/MoeenFJ/TMG-PKGBUILDs-pipa" target="_blank" rel="noopener noreferrer">PKGBUILDs ↗</a>
+              <a href="https://github.com/MoeenFJ/CodeforcesReminder" target="_blank" rel="noopener noreferrer">CodeforcesReminder ↗</a>
+              <a href="https://github.com/MoeenFJ/Aula-H510-RGB" target="_blank" rel="noopener noreferrer">Aula-H510-RGB ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fractal Transition: Other Projects -> Hobbies -->
+    <div class="fractal-bridge" style="--from:#f2f3f5; --to:#d5cab4;" aria-hidden="true">
+      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
+        <rect width="1440" height="150" fill="var(--from)" />
+        <g filter="url(#fractal-dissolve-a)">
+          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.3" />
+          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.6" />
+          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
+        </g>
+        <rect y="138" width="1440" height="20" fill="var(--to)" />
+      </svg>
+    </div>
+
+    <!-- =====================================================
+         6. HOBBIES (Homelab, Gaming, Hiking)
+         ===================================================== -->
+    <section id="hobbies" class="biome biome-hobbies" data-biome-section="hobbies">
+      <div class="container biome-content">
+        <div class="hb-header">
+          <div class="hb-bar">
+            <span>Hobbies &amp; Personal Interests</span>
+            <span>Homelab · Gaming · Hiking</span>
+          </div>
+          <h2>Hobbies</h2>
+          <p class="hb-sub">Self-hosted infrastructure, story-driven games, and getting outdoors.</p>
+        </div>
+
+        <div class="hb-grid">
+          <article class="hb-panel">
+            <div class="hb-panel-title">Homelab</div>
+            <div class="hb-panel-body">
+              <p>
+                Daily-driving <strong>Arch Linux</strong>, <strong>CachyOS</strong>, and <strong>NixOS</strong> on workstations alongside <strong>LineageOS</strong> on mobile.
+              </p>
+              <p>
+                Running a self-hosted <strong>Proxmox</strong> virtualization setup hosting <strong>Home Assistant</strong>, automated workflows in <strong>n8n</strong>, and local assistant tooling via <strong>Ollama</strong>.
+              </p>
+            </div>
+          </article>
+
+          <article class="hb-panel">
+            <div class="hb-panel-title">Gaming</div>
+            <div class="hb-panel-body">
+              <p class="hb-fav-label">Favorites:</p>
+              <ul class="hb-list">
+                <li><strong>NieR</strong> (and Drakengard) series</li>
+                <li><strong>Final Fantasy XIV</strong></li>
+                <li><strong>Fallout</strong> series</li>
+                <li><strong>Expedition 33</strong></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="hb-panel">
+            <div class="hb-panel-title">Hiking</div>
+            <div class="hb-panel-body">
+              <p>
+                Spending time outdoors hiking mountains to step away from screens, labs, and hardware benches.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fractal Transition: Hobbies -> Contact -->
+    <div class="fractal-bridge" style="--from:#c9c3ab; --to:#f8f7f3;" aria-hidden="true">
+      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
+        <rect width="1440" height="150" fill="var(--from)" />
+        <g filter="url(#fractal-dissolve-b)">
+          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.3" />
+          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.6" />
+          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
+        </g>
+        <rect y="138" width="1440" height="20" fill="var(--to)" />
+      </svg>
+    </div>
+
+    <!-- =====================================================
+         7. CONTACT
+         ===================================================== -->
+    <section id="contact" class="biome biome-contact" data-biome-section="contact">
+      <div class="container contact-inner">
+        <div>
+          <span class="ov-kicker">Contact</span>
+          <h2>Get in Touch</h2>
+          <p>
+            Open to research collaborations, hardware/embedded R&amp;D, and autonomous robotics engineering.
+          </p>
+        </div>
+        <div class="ov-actions">
+          <a href="mailto:moeenfarhadi@gmail.com" class="ov-btn ov-btn-primary">moeenfarhadi@gmail.com</a>
+          <button class="ov-btn" id="copy-email-btn" data-email="moeenfarhadi@gmail.com">Copy Email</button>
+          <a href="https://github.com/MoeenFJ" target="_blank" rel="noopener noreferrer" class="ov-btn">GitHub ↗</a>
+          <a href="https://linkedin.com/in/moeenfj" target="_blank" rel="noopener noreferrer" class="ov-btn">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <span>&copy; <span id="year"></span> Moeen Farhadi (Mohammad Moeen Farhadi Jahroodi)</span>
+      <span>Tehran, Iran · Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
