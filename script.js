@@ -154,11 +154,42 @@
     });
   }
 
-  // Image Lightbox
+  // Slideshows & Image Lightbox
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightbox-img");
   const lightboxCap = document.getElementById("lightbox-caption");
+  const lightboxCounter = document.getElementById("lightbox-counter");
+  const lightboxPrev = document.getElementById("lightbox-prev");
+  const lightboxNext = document.getElementById("lightbox-next");
   const lightboxClose = document.getElementById("lightbox-close");
+
+  let lbItems = [];
+  let lbIndex = 0;
+
+  const renderLightbox = () => {
+    if (!lightbox || !lightboxImg || !lightboxCap || !lbItems.length) return;
+    const item = lbItems[lbIndex];
+    lightboxImg.src = item.src;
+    lightboxImg.alt = item.alt;
+    lightboxCap.textContent = item.caption;
+    if (lightboxCounter) {
+      lightboxCounter.textContent = lbItems.length > 1 ? `${lbIndex + 1} / ${lbItems.length}` : "";
+    }
+    if (lightboxPrev && lightboxNext) {
+      const single = lbItems.length <= 1;
+      lightboxPrev.classList.toggle("hidden", single);
+      lightboxNext.classList.toggle("hidden", single);
+    }
+  };
+
+  const openLightbox = (items, index) => {
+    if (!lightbox) return;
+    lbItems = items;
+    lbIndex = index;
+    renderLightbox();
+    lightbox.classList.add("open");
+    lightbox.setAttribute("aria-hidden", "false");
+  };
 
   const closeLightbox = () => {
     if (!lightbox) return;
@@ -166,19 +197,86 @@
     lightbox.setAttribute("aria-hidden", "true");
   };
 
+  document.querySelectorAll("[data-slideshow]").forEach((root) => {
+    const slides = Array.from(root.querySelectorAll(".slide"));
+    const prevBtn = root.querySelector(".slide-prev");
+    const nextBtn = root.querySelector(".slide-next");
+    const captionEl = root.querySelector(".slide-caption");
+    const counterEl = root.querySelector(".slide-counter");
+    const dotsWrap = root.querySelector(".slide-dots");
+    if (!slides.length) return;
+
+    let current = 0;
+    const dots = [];
+
+    slides.forEach((_, idx) => {
+      if (!dotsWrap) return;
+      const dot = document.createElement("button");
+      dot.type = "button";
+      dot.className = "slide-dot" + (idx === 0 ? " active" : "");
+      dot.setAttribute("aria-label", `Go to slide ${idx + 1}`);
+      dot.addEventListener("click", () => goTo(idx));
+      dotsWrap.appendChild(dot);
+      dots.push(dot);
+    });
+
+    const goTo = (idx) => {
+      current = (idx + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle("active", i === current));
+      dots.forEach((d, i) => d.classList.toggle("active", i === current));
+      const cap = slides[current].querySelector("figcaption");
+      if (captionEl && cap) captionEl.textContent = cap.textContent;
+      if (counterEl) counterEl.textContent = `${current + 1} / ${slides.length}`;
+    };
+
+    if (prevBtn) prevBtn.addEventListener("click", () => goTo(current - 1));
+    if (nextBtn) nextBtn.addEventListener("click", () => goTo(current + 1));
+
+    const items = slides.map((s) => {
+      const img = s.querySelector("img");
+      const cap = s.querySelector("figcaption");
+      return {
+        src: img ? img.currentSrc || img.src : "",
+        alt: img ? img.alt : "",
+        caption: cap ? cap.textContent : ""
+      };
+    });
+
+    slides.forEach((s, i) => {
+      const img = s.querySelector("img");
+      if (img) {
+        img.addEventListener("click", () => openLightbox(items, i));
+      }
+    });
+
+    goTo(0);
+  });
+
   document.querySelectorAll(".media-card img").forEach((img) => {
     img.addEventListener("click", () => {
-      if (!lightbox || !lightboxImg || !lightboxCap) return;
       const fig = img.closest("figure");
       const cap = fig ? fig.querySelector("figcaption") : null;
-      lightboxImg.src = img.currentSrc || img.src;
-      lightboxImg.alt = img.alt;
-      lightboxCap.textContent = cap ? cap.textContent : img.alt;
-      lightbox.classList.add("open");
-      lightbox.setAttribute("aria-hidden", "false");
+      openLightbox(
+        [{ src: img.currentSrc || img.src, alt: img.alt, caption: cap ? cap.textContent : img.alt }],
+        0
+      );
     });
   });
 
+  if (lightboxPrev) {
+    lightboxPrev.addEventListener("click", () => {
+      if (lbItems.length <= 1) return;
+      lbIndex = (lbIndex - 1 + lbItems.length) % lbItems.length;
+      renderLightbox();
+    });
+  }
+  if (lightboxNext) {
+    lightboxNext.addEventListener("click", () => {
+      if (lbItems.length <= 1) return;
+      lbIndex = (lbIndex + 1) % lbItems.length;
+      renderLightbox();
+    });
+  }
   if (lightboxClose) {
     lightboxClose.addEventListener("click", closeLightbox);
   }
@@ -188,6 +286,15 @@
     });
   }
   document.addEventListener("keydown", (e) => {
+    if (!lightbox || !lightbox.classList.contains("open")) return;
     if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft" && lbItems.length > 1) {
+      lbIndex = (lbIndex - 1 + lbItems.length) % lbItems.length;
+      renderLightbox();
+    }
+    if (e.key === "ArrowRight" && lbItems.length > 1) {
+      lbIndex = (lbIndex + 1) % lbItems.length;
+      renderLightbox();
+    }
   });
 })();
