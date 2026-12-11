@@ -25,12 +25,12 @@
     return `rgb(${r},${g},${bl})`;
   };
 
-  // Solid-color recursive triangle fractal borders following a smooth gradient
+  // Solid-color recursive triangle fractal borders with crisp faceted steps
   const buildTriangleFractal = (container, seed) => {
     const W = 1600;
-    const H = 84;
+    const H = 96;
     const rowH = H / 2;
-    const B = 48;
+    const B = 54;
     const NS = "http://www.w3.org/2000/svg";
 
     const styles = getComputedStyle(container);
@@ -57,13 +57,13 @@
       const cy = (pts[0][1] + pts[1][1] + pts[2][1]) / 3;
       const ridge =
         rowH +
-        8 * Math.sin(cx * 0.008 + seed * 1.7) +
-        4 * Math.cos(cx * 0.021 - seed * 0.9);
+        10 * Math.sin(cx * 0.008 + seed * 1.7) +
+        5 * Math.cos(cx * 0.021 - seed * 0.9);
       const dist = Math.abs(cy - ridge);
       const h = hashPts(pts);
 
-      const maxSubChance = dist < 18 ? 86 : dist < 30 ? 55 : 20;
-      if (depth < 3 && h % 100 < maxSubChance - depth * 12) {
+      const maxSubChance = dist < 22 ? 88 : dist < 34 ? 58 : 22;
+      if (depth < 3 && h % 100 < maxSubChance - depth * 11) {
         const [p0, p1, p2] = pts;
         const m01 = [(p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2];
         const m12 = [(p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2];
@@ -75,13 +75,14 @@
         return;
       }
 
-      // Smooth vertical gradient progress [0..1] with gentle crystalline facet offset
+      // Stepped solid fractal facets following smooth vertical gradient
       const rawT = Math.max(0, Math.min(1, (cy - 5) / (H - 10)));
       const smoothT = rawT * rawT * (3 - 2 * rawT);
       const edgeFade = Math.sin(rawT * Math.PI);
-      const jitter = (((h % 1000) / 1000) - 0.5) * 0.14 * edgeFade;
-      const t = Math.max(0, Math.min(1, smoothT + jitter));
-      leaves.push([pts, mixRgb(fromRgb, toRgb, t)]);
+      const facetOffset = (((h % 1000) / 1000) - 0.5) * 0.34 * edgeFade;
+      const clamped = Math.max(0, Math.min(1, smoothT + facetOffset));
+      const stepped = Math.round(clamped * 5) / 5;
+      leaves.push([pts, mixRgb(fromRgb, toRgb, stepped)]);
     };
 
     // Full gapless 2-row triangular tessellation across -B .. W + B

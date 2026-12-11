@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="arch-glow-1" cx="85%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#c3cef2" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#dce4f5" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="arch-glow-2" cx="10%" cy="85%" r="48%">
+      <stop offset="0%" stop-color="#f1d9bc" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#dce4f5" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="arch-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#4338ca" stroke-opacity="0.09" stroke-width="0.8" />
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="#dce4f5" />
+  <rect width="1600" height="900" fill="url(#arch-grid)" />
+  <rect width="1600" height="900" fill="url(#arch-glow-1)" />
+  <rect width="1600" height="900" fill="url(#arch-glow-2)" />
+
+  <!-- Detailed Silicon Wafer & SoC Die Floorplan (Upper Right) -->
+  <g transform="translate(1060, 50)" fill="none" stroke="#3730a3" stroke-opacity="0.22" stroke-width="1.6">
+    <!-- Outer Wafer Rings -->
+    <circle cx="260" cy="240" r="240" stroke-dasharray="10 6" stroke-opacity="0.16" />
+    <circle cx="260" cy="240" r="210" stroke-opacity="0.18" />
+    <!-- Main SoC Die Package -->
+    <rect x="115" y="95" width="290" height="290" rx="8" fill="#eef2ff" fill-opacity="0.45" stroke-width="2" />
+    <rect x="132" y="112" width="256" height="256" rx="4" stroke-opacity="0.26" />
+    <!-- Internal Core & Accelerator Blocks -->
+    <rect x="148" y="128" width="118" height="106" rx="3" fill="#c7d2fe" fill-opacity="0.35" />
+    <rect x="278" y="128" width="94" height="106" rx="3" fill="#fde68a" fill-opacity="0.35" stroke="#b45309" stroke-opacity="0.3" />
+    <rect x="148" y="248" width="224" height="54" rx="3" fill="#c7d2fe" fill-opacity="0.28" />
+    <rect x="148" y="314" width="106" height="38" rx="2" />
+    <rect x="266" y="314" width="106" height="38" rx="2" />
+    <!-- Bond Pads Along All 4 Edges -->
+    <g fill="#b45309" fill-opacity="0.3" stroke="none">
+      <rect x="145" y="83" width="12" height="12" /><rect x="175" y="83" width="12" height="12" /><rect x="205" y="83" width="12" height="12" /><rect x="235" y="83" width="12" height="12" /><rect x="265" y="83" width="12" height="12" /><rect x="295" y="83" width="12" height="12" /><rect x="325" y="83" width="12" height="12" /><rect x="355" y="83" width="12" height="12" />
+      <rect x="145" y="385" width="12" height="12" /><rect x="175" y="385" width="12" height="12" /><rect x="205" y="385" width="12" height="12" /><rect x="235" y="385" width="12" height="12" /><rect x="265" y="385" width="12" height="12" /><rect x="295" y="385" width="12" height="12" /><rect x="325" y="385" width="12" height="12" /><rect x="355" y="385" width="12" height="12" />
+    </g>
+    <!-- PCB / Bus Routing Traces -->
+    <path d="M 115 160 H 10 L -50 220 H -220" stroke-width="1.8" />
+    <path d="M 115 190 H 30 L -30 250 H -220" stroke-width="1.5" stroke="#b45309" stroke-opacity="0.26" />
+    <path d="M 115 220 H 50 L -10 280 H -220" stroke-width="1.5" />
+    <path d="M 260 397 V 520 L 180 600 H -100" stroke-width="1.8" />
+    <path d="M 290 397 V 540 L 210 620 H -100" stroke-width="1.5" stroke="#b45309" stroke-opacity="0.25" />
+    <circle cx="-220" cy="220" r="6" fill="#3730a3" fill-opacity="0.3" />
+    <circle cx="-220" cy="250" r="6" fill="#b45309" fill-opacity="0.3" />
+    <circle cx="-220" cy="280" r="6" fill="#3730a3" fill-opacity="0.3" />
+  </g>
+
+  <!-- Logic Gate & Timing Waveform Illustration (Left Margin & Bottom) -->
+  <g fill="none" stroke="#3730a3" stroke-opacity="0.22" stroke-width="1.7">
+    <!-- Digital Clock & Data Timing Waveforms -->
+    <path d="M 40 760 h 40 v -26 h 40 v 26 h 40 v -26 h 40 v 26 h 40 v -26 h 40 v 26 h 40 v -26 h 40 v 26" />
+    <path d="M 40 805 h 55 l 12 -24 h 68 l 12 24 h 85 l 12 -24 h 60 l 12 24" stroke="#b45309" stroke-opacity="0.28" />
+    <!-- Logic Gate Symbols (AND / MUX) -->
+    <g transform="translate(60, 120)">
+      <path d="M 0 0 H 36 A 26 26 0 0 1 36 52 H 0 Z" fill="#eef2ff" fill-opacity="0.4" />
+      <line x1="-24" y1="14" x2="0" y2="14" />
+      <line x1="-24" y1="38" x2="0" y2="38" />
+      <line x1="62" y1="26" x2="110" y2="26" />
+      <polygon points="110,4 148,14 148,38 110,48" fill="#fde68a" fill-opacity="0.35" stroke="#b45309" stroke-opacity="0.3" />
+      <line x1="148" y1="26" x2="200" y2="26" />
+    </g>
+  </g>
+</svg>

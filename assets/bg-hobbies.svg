@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="hb-lav" cx="16%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#d5c6f7" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#e7dff4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hb-sky" cx="86%" cy="76%" r="55%">
+      <stop offset="0%" stop-color="#c3e2f7" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#e7dff4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hb-peach" cx="52%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#f7d8c4" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#e7dff4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hb-ribbon-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#0ea5e9" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.18" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#e7dff4" />
+  <rect width="1600" height="900" fill="url(#hb-lav)" />
+  <rect width="1600" height="900" fill="url(#hb-sky)" />
+  <rect width="1600" height="900" fill="url(#hb-peach)" />
+
+  <!-- Sweeping Abstract Organic Ribbons -->
+  <path d="M -80 610 C 260 360, 560 760, 940 440 S 1380 200, 1680 420 L 1680 510 C 1380 300, 960 540, 580 830 S 220 480, -80 700 Z" fill="url(#hb-ribbon-1)" />
+  <path d="M -80 210 C 310 380, 680 70, 1080 280 S 1420 450, 1680 230" fill="none" stroke="#7c3aed" stroke-opacity="0.2" stroke-width="2.4" />
+  <path d="M -80 245 C 330 415, 700 105, 1100 315 S 1440 485, 1680 265" fill="none" stroke="#0284c7" stroke-opacity="0.16" stroke-width="1.6" stroke-dasharray="9 7" />
+
+  <!-- Abstract Geometric Prisms, Rings & Ripples -->
+  <g fill="none">
+    <circle cx="1310" cy="210" r="145" stroke="#6d28d9" stroke-opacity="0.18" stroke-width="2" />
+    <circle cx="1310" cy="210" r="205" stroke="#6d28d9" stroke-opacity="0.13" stroke-width="1.5" stroke-dasharray="10 8" />
+    <circle cx="1390" cy="150" r="56" fill="#fde68a" fill-opacity="0.35" stroke="#d97706" stroke-opacity="0.25" stroke-width="1.6" />
+
+    <polygon points="180,620 290,540 340,670 210,730" fill="#ddd6fe" fill-opacity="0.45" stroke="#6d28d9" stroke-opacity="0.22" stroke-width="1.6" />
+    <polygon points="240,560 350,480 400,610 270,670" stroke="#0284c7" stroke-opacity="0.2" stroke-width="1.5" />
+
+    <circle cx="220" cy="190" r="88" stroke="#0284c7" stroke-opacity="0.18" stroke-width="1.8" />
+    <circle cx="220" cy="190" r="48" fill="#bae6fd" fill-opacity="0.35" />
+
+    <circle cx="1220" cy="720" r="110" stroke="#059669" stroke-opacity="0.18" stroke-width="1.8" />
+    <circle cx="1220" cy="720" r="65" fill="#bbf7d0" fill-opacity="0.32" />
+  </g>
+</svg>

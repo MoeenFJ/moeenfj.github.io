@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="sk-warm" cx="85%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#ebd1b7" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#f2e5d9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="sk-cool" cx="12%" cy="80%" r="48%">
+      <stop offset="0%" stop-color="#d8e2ec" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#f2e5d9" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="sk-hex" width="60" height="52" patternUnits="userSpaceOnUse">
+      <polygon points="30,2 58,15 58,39 30,50 2,39 2,15" fill="none" stroke="#9a3412" stroke-opacity="0.09" stroke-width="0.9" />
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="#f2e5d9" />
+  <rect width="1600" height="900" fill="url(#sk-hex)" />
+  <rect width="1600" height="900" fill="url(#sk-warm)" />
+  <rect width="1600" height="900" fill="url(#sk-cool)" />
+
+  <!-- Interlocking Precision Gears (Upper Right) -->
+  <g transform="translate(1320, 210)" fill="none" stroke="#9a3412" stroke-opacity="0.22" stroke-width="2">
+    <circle r="115" stroke-dasharray="16 14" stroke-width="14" stroke-opacity="0.14" />
+    <circle r="98" />
+    <circle r="52" fill="#fff7ed" fill-opacity="0.45" />
+    <circle r="18" />
+    <line x1="-98" y1="0" x2="98" y2="0" stroke-opacity="0.14" />
+    <line x1="0" y1="-98" x2="0" y2="98" stroke-opacity="0.14" />
+  </g>
+  <g transform="translate(1155, 345)" fill="none" stroke="#475569" stroke-opacity="0.24" stroke-width="1.8">
+    <circle r="72" stroke-dasharray="12 10" stroke-width="10" stroke-opacity="0.15" />
+    <circle r="60" />
+    <circle r="24" fill="#fff7ed" fill-opacity="0.4" />
+  </g>
+
+  <!-- Oscilloscope / Signal Waveforms & Vector Nodes (Bottom & Left) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M -20 730 C 120 620, 260 840, 400 730 S 680 620, 820 730 S 1100 840, 1240 730 S 1480 620, 1620 730" stroke="#9a3412" stroke-opacity="0.22" stroke-width="2.2" />
+    <path d="M -20 760 C 140 660, 280 860, 420 760 S 700 660, 840 760 S 1120 860, 1260 760 S 1500 660, 1620 760" stroke="#475569" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="6 6" />
+    <!-- Isometric Cube Cluster (Left) -->
+    <g transform="translate(80, 140)" stroke="#9a3412" stroke-opacity="0.2" stroke-width="1.5">
+      <polygon points="60,0 120,34 120,102 60,136 0,102 0,34" fill="#fff7ed" fill-opacity="0.35" />
+      <polyline points="0,34 60,68 120,34" />
+      <line x1="60" y1="68" x2="60" y2="136" />
+    </g>
+  </g>
+</svg>

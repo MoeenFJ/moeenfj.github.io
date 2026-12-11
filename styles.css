@@ -13,7 +13,7 @@ body {
   font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   line-height: 1.62;
   color: #1a1f2c;
-  background: #f8f7f3;
+  background: #f7f0e4;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -65,7 +65,7 @@ code {
    ========================================================= */
 .fractal-bridge {
   width: 100%;
-  height: 84px;
+  height: 96px;
   overflow: hidden;
   line-height: 0;
   pointer-events: none;
@@ -80,15 +80,22 @@ code {
 }
 
 /* =========================================================
-   1. OVERVIEW (Warm Sunlit Monograph)
+   1. OVERVIEW (Warm Parchment Monograph + Drafting Vector)
    ========================================================= */
 .biome-overview {
-  background-color: #f8f7f3;
-  background-image:
-    radial-gradient(ellipse 70% 55% at 88% 10%, rgba(30, 58, 138, 0.06), transparent 65%),
-    radial-gradient(ellipse 55% 45% at 8% 85%, rgba(180, 140, 80, 0.06), transparent 60%);
+  background-color: #f7f0e4;
   color: #1a1f2c;
-  padding: 5rem 0 4rem;
+  padding: 5rem 0 4.25rem;
+}
+
+.biome-overview::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, transparent 86%, #f7f0e4 100%),
+    url("assets/bg-overview.svg") center / cover no-repeat;
+  z-index: 0;
 }
 
 .ov-kicker {
@@ -113,7 +120,7 @@ code {
 
 .ov-alias {
   margin: 0 0 1.15rem;
-  color: #525866;
+  color: #4b5563;
   font-size: 1rem;
 }
 
@@ -124,7 +131,7 @@ code {
 .ov-lead {
   margin: 0 0 1.75rem;
   font-size: 1.1rem;
-  color: #3f4654;
+  color: #374151;
   max-width: 720px;
 }
 
@@ -146,8 +153,8 @@ code {
   border-radius: 5px;
   font-size: 0.88rem;
   font-weight: 600;
-  border: 1px solid #d5d0c5;
-  background: #ffffff;
+  border: 1px solid #cbbda4;
+  background: rgba(255, 255, 255, 0.88);
   color: #1a1f2c;
   cursor: pointer;
   font-family: inherit;
@@ -156,7 +163,7 @@ code {
 
 .ov-btn:hover {
   border-color: #1e3a8a;
-  background: #f9fafb;
+  background: #ffffff;
   text-decoration: none;
 }
 
@@ -184,7 +191,7 @@ code {
   font-size: 1.3rem;
   color: #111827;
   padding-bottom: 0.45rem;
-  border-bottom: 1px solid #dfdacf;
+  border-bottom: 1px solid rgba(139, 111, 66, 0.35);
 }
 
 .ov-list {
@@ -194,8 +201,10 @@ code {
 }
 
 .ov-card {
-  background: rgba(255, 255, 255, 0.94);
-  border: 1px solid #dfdacf;
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #d9ccb6;
   padding: 1.05rem 1.15rem;
   border-radius: 5px;
 }
@@ -237,7 +246,7 @@ code {
 .ov-card p {
   margin: 0;
   font-size: 0.88rem;
-  color: #525866;
+  color: #4b5563;
 }
 
 .ov-card strong {
@@ -245,10 +254,10 @@ code {
 }
 
 /* =========================================================
-   2. COMPUTER ARCHITECTURE (Light Silicon Cleanroom)
+   2. COMPUTER ARCHITECTURE (Periwinkle Silicon Die Vector)
    ========================================================= */
 .biome-arch {
-  background-color: #edf1f8;
+  background-color: #dce4f5;
   color: #111827;
 }
 
@@ -257,10 +266,8 @@ code {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to bottom, #edf1f8 0%, transparent 10%, transparent 90%, #edf1f8 100%),
-    radial-gradient(ellipse 48% 55% at 92% 20%, rgba(55, 48, 163, 0.09), transparent 68%),
-    radial-gradient(ellipse 42% 45% at 8% 82%, rgba(180, 83, 9, 0.07), transparent 65%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='600' viewBox='0 0 900 600'%3E%3Cg fill='none' stroke='%233730a3' stroke-opacity='0.08' stroke-width='1.4'%3E%3Crect x='600' y='35' width='255' height='190' rx='4'/%3E%3Crect x='628' y='62' width='86' height='62'/%3E%3Crect x='734' y='62' width='94' height='62'/%3E%3Crect x='628' y='142' width='200' height='58'/%3E%3Cpath d='M500 90h100M455 155h145M710 225v145l-85 85H350'/%3E%3Ccircle cx='500' cy='90' r='4' fill='%23b45309' fill-opacity='0.22'/%3E%3Ccircle cx='455' cy='155' r='4' fill='%23b45309' fill-opacity='0.22'/%3E%3Ccircle cx='350' cy='455' r='5' fill='%233730a3' fill-opacity='0.22'/%3E%3C/g%3E%3C/svg%3E") right center / cover no-repeat;
+    linear-gradient(to bottom, #dce4f5 0%, transparent 10%, transparent 90%, #dce4f5 100%),
+    url("assets/bg-arch.svg") center / cover no-repeat;
   z-index: 0;
 }
 
@@ -284,8 +291,8 @@ code {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.74rem;
   padding: 0.35rem 0.7rem;
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid #cbd5e1;
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid #b4c0e4;
   color: #3730a3;
   font-weight: 600;
 }
@@ -298,9 +305,10 @@ code {
 }
 
 .arch-card {
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(6px);
-  border: 1px solid #cbd5e1;
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #bcc7e6;
   border-top: 2px solid #3730a3;
   padding: 1.25rem;
 }
@@ -329,7 +337,7 @@ code {
 .arch-card p {
   margin: 0;
   font-size: 0.9rem;
-  color: #475569;
+  color: #3f4b61;
 }
 
 .arch-split {
@@ -339,15 +347,16 @@ code {
 }
 
 .arch-panel {
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(6px);
-  border: 1px solid #cbd5e1;
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #bcc7e6;
   padding: 1.3rem;
 }
 
 .arch-pub {
   padding: 0.75rem 0;
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1px solid #dce2f2;
   font-size: 0.88rem;
 }
 
@@ -375,7 +384,7 @@ code {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.7rem;
   padding: 0.2rem 0.5rem;
-  border: 1px solid #cbd5e1;
+  border: 1px solid #bcc7e6;
   background: #f8fafc;
   color: #1e293b;
   cursor: pointer;
@@ -403,7 +412,7 @@ code {
   display: flex;
   gap: 0.6rem;
   padding: 0.48rem 0;
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1px solid #dce2f2;
 }
 
 .arch-teach-list li:last-child {
@@ -419,10 +428,10 @@ code {
 }
 
 /* =========================================================
-   3. ROBOTICS (Light Engineering Blueprint & LiDAR Slate)
+   3. ROBOTICS (Sky-Cyan LiDAR & Rover Vector Blueprint)
    ========================================================= */
 .biome-robotics {
-  background-color: #e8f0f6;
+  background-color: #d5eaf2;
   color: #0f172a;
 }
 
@@ -431,10 +440,8 @@ code {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to bottom, #e8f0f6 0%, transparent 12%, transparent 88%, #e8f0f6 100%),
-    radial-gradient(ellipse 46% 52% at 90% 25%, rgba(2, 132, 199, 0.1), transparent 65%),
-    radial-gradient(ellipse 40% 45% at 10% 80%, rgba(217, 119, 6, 0.08), transparent 60%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='480' viewBox='0 0 640 480'%3E%3Cg fill='none' stroke='%230284c7' stroke-opacity='0.1'%3E%3Ccircle cx='520' cy='240' r='70'/%3E%3Ccircle cx='520' cy='240' r='140' stroke-dasharray='6 6'/%3E%3Ccircle cx='520' cy='240' r='210'/%3E%3Cpath d='M520 0v480M240 240h400' stroke-dasharray='4 6'/%3E%3Cpath d='M320 40L520 240L320 440' stroke='%23d97706' stroke-opacity='0.11'/%3E%3C/g%3E%3C/svg%3E") right center / cover no-repeat;
+    linear-gradient(to bottom, #d5eaf2 0%, transparent 10%, transparent 90%, #d5eaf2 100%),
+    url("assets/bg-robotics.svg") center / cover no-repeat;
   z-index: 0;
 }
 
@@ -462,9 +469,10 @@ code {
 }
 
 .robo-card {
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(6px);
-  border: 1px solid #cbd9e6;
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #b5d5e3;
   border-top: 2px solid #0284c7;
   padding: 1.35rem;
 }
@@ -492,7 +500,7 @@ code {
 .robo-year {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.72rem;
-  color: #64748b;
+  color: #475569;
 }
 
 .robo-card h3 {
@@ -512,15 +520,15 @@ code {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.72rem;
   padding: 0.18rem 0.5rem;
-  background: rgba(2, 132, 199, 0.08);
-  border: 1px solid rgba(2, 132, 199, 0.22);
+  background: rgba(2, 132, 199, 0.1);
+  border: 1px solid rgba(2, 132, 199, 0.25);
   color: #0369a1;
   font-weight: 500;
 }
 
 .robo-card p {
   margin: 0;
-  color: #475569;
+  color: #334155;
   font-size: 0.93rem;
 }
 
@@ -534,7 +542,7 @@ code {
   gap: 1rem;
   margin-top: 1rem;
   padding-top: 0.85rem;
-  border-top: 1px solid #e2eaf2;
+  border-top: 1px solid #d5e7ef;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.8rem;
   font-weight: 600;
@@ -545,27 +553,28 @@ code {
 }
 
 /* =========================================================
-   4. SKILLS (Cool Alabaster & Steel)
+   4. SKILLS (Warm Sandstone + Precision Gears Vector)
    ========================================================= */
 .biome-skills {
-  background-color: #f2f4f7;
-  background-image:
-    repeating-linear-gradient(
-      135deg,
-      rgba(15, 23, 42, 0.015) 0px,
-      rgba(15, 23, 42, 0.015) 1px,
-      transparent 1px,
-      transparent 14px
-    ),
-    radial-gradient(ellipse 50% 60% at 85% 20%, rgba(37, 99, 235, 0.06), transparent 65%);
-  color: #18181b;
+  background-color: #f2e5d9;
+  color: #1f1a16;
+}
+
+.biome-skills::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, #f2e5d9 0%, transparent 10%, transparent 90%, #f2e5d9 100%),
+    url("assets/bg-skills.svg") center / cover no-repeat;
+  z-index: 0;
 }
 
 .sk-kicker {
   display: block;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.74rem;
-  color: #2563eb;
+  color: #9a3412;
   font-weight: 600;
   letter-spacing: 0.08em;
   margin-bottom: 0.25rem;
@@ -574,7 +583,7 @@ code {
 .biome-skills h2 {
   margin: 0;
   font-size: 1.8rem;
-  color: #0f172a;
+  color: #1f1a16;
 }
 
 .sk-grid {
@@ -584,9 +593,11 @@ code {
 }
 
 .sk-card {
-  background: rgba(255, 255, 255, 0.94);
-  border: 1px solid #d8dee6;
-  border-left: 3px solid #2563eb;
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #dfc8b4;
+  border-left: 3px solid #9a3412;
   border-radius: 6px;
   padding: 1.25rem;
 }
@@ -595,7 +606,7 @@ code {
   display: block;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.72rem;
-  color: #2563eb;
+  color: #9a3412;
   font-weight: 600;
   margin-bottom: 0.35rem;
 }
@@ -603,21 +614,21 @@ code {
 .sk-card h3 {
   margin: 0 0 0.45rem;
   font-size: 1.06rem;
-  color: #0f172a;
+  color: #1f1a16;
 }
 
 .sk-card p {
   margin: 0;
   font-size: 0.9rem;
-  color: #475569;
+  color: #4a3f37;
 }
 
 /* =========================================================
-   5. OTHER PROJECTS (Light Sage-Mint Studio Blueprint)
+   5. OTHER PROJECTS (Mint-Jade Workbench Vector)
    ========================================================= */
 .biome-other {
-  background-color: #eef5f3;
-  color: #132a27;
+  background-color: #d7ece4;
+  color: #102a25;
 }
 
 .biome-other::before {
@@ -625,10 +636,8 @@ code {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 55% 55% at 86% 80%, rgba(13, 148, 136, 0.08), transparent 65%),
-    linear-gradient(to right, rgba(13, 148, 136, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(13, 148, 136, 0.04) 1px, transparent 1px);
-  background-size: auto, 44px 44px, 44px 44px;
+    linear-gradient(to bottom, #d7ece4 0%, transparent 10%, transparent 90%, #d7ece4 100%),
+    url("assets/bg-other.svg") center / cover no-repeat;
   z-index: 0;
 }
 
@@ -657,8 +666,10 @@ code {
 .ot-card {
   display: flex;
   flex-direction: column;
-  background: rgba(255, 255, 255, 0.94);
-  border: 1px solid #cce0dc;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #b4d8cb;
   border-radius: 6px;
   padding: 1.2rem;
   transition: border-color 0.15s ease;
@@ -685,7 +696,7 @@ code {
 .ot-card p {
   margin: 0;
   font-size: 0.88rem;
-  color: #46615d;
+  color: #36524d;
   flex-grow: 1;
 }
 
@@ -695,7 +706,7 @@ code {
   gap: 0.8rem;
   margin-top: 0.9rem;
   padding-top: 0.75rem;
-  border-top: 1px solid #e1eeeb;
+  border-top: 1px solid #d4ebe3;
   font-size: 0.82rem;
   font-weight: 600;
 }
@@ -705,25 +716,21 @@ code {
 }
 
 /* =========================================================
-   6. HOBBIES: LIGHT ABSTRACT SECTION + HOMELAB / NIER / NATURE BOXES
+   6. HOBBIES: LIGHT ABSTRACT VECTOR + HOMELAB / NIER / NATURE BOXES
    ========================================================= */
 .biome-hobbies {
-  background-color: #f3f1f8;
+  background-color: #e7dff4;
   color: #1f1d2b;
   padding: 4.5rem 0 4.75rem;
 }
 
-/* Light Abstract Flowing Geometric Curves & Pastel Wash Wallpaper */
 .biome-hobbies::before {
   content: "";
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to bottom, #f3f1f8 0%, transparent 14%, transparent 86%, #f3f1f8 100%),
-    radial-gradient(ellipse 48% 55% at 14% 25%, rgba(124, 58, 237, 0.08), transparent 65%),
-    radial-gradient(ellipse 46% 52% at 88% 75%, rgba(14, 165, 233, 0.08), transparent 65%),
-    radial-gradient(ellipse 40% 45% at 52% 50%, rgba(16, 185, 129, 0.06), transparent 70%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 520' preserveAspectRatio='xMidYMid slice'%3E%3Cg fill='none' stroke='%237c3aed' stroke-opacity='0.11' stroke-width='1.3'%3E%3Cpath d='M-80 390 C 260 190, 520 470, 880 250 S 1320 120, 1520 290'/%3E%3Cpath d='M-80 430 C 290 230, 540 500, 910 280 S 1350 160, 1520 330' stroke='%230284c7' stroke-opacity='0.09'/%3E%3Cpath d='M-80 120 C 310 280, 660 40, 1020 220 S 1340 380, 1520 190' stroke='%23059669' stroke-opacity='0.08'/%3E%3Ccircle cx='1160' cy='140' r='110' stroke-opacity='0.08'/%3E%3Ccircle cx='1160' cy='140' r='175' stroke-dasharray='5 8' stroke-opacity='0.07'/%3E%3Ccircle cx='240' cy='380' r='95' stroke='%230284c7' stroke-opacity='0.08'/%3E%3C/g%3E%3C/svg%3E") center / cover no-repeat;
+    linear-gradient(to bottom, #e7dff4 0%, transparent 10%, transparent 90%, #e7dff4 100%),
+    url("assets/bg-hobbies.svg") center / cover no-repeat;
   z-index: 0;
 }
 
@@ -750,7 +757,7 @@ code {
 
 .hb-sub {
   margin: 0;
-  color: #555168;
+  color: #4d4860;
   font-size: 0.95rem;
 }
 
@@ -784,16 +791,16 @@ code {
 
 /* --- Box 1: Light Networking & Homelab Theme --- */
 .hb-homelab {
-  background-color: #f8fbfc;
+  background-color: #f6fbfd;
   background-image:
-    radial-gradient(rgba(15, 118, 110, 0.1) 1px, transparent 1px),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='260' viewBox='0 0 320 260'%3E%3Cg fill='none' stroke='%230284c7' stroke-opacity='0.12' stroke-width='1.1'%3E%3Cpath d='M20 210 H120 L150 180 H290'/%3E%3Cpath d='M40 235 H160 L190 205 H300' stroke='%23059669' stroke-opacity='0.12'/%3E%3Ccircle cx='150' cy='180' r='3' fill='%230284c7' fill-opacity='0.25'/%3E%3Ccircle cx='190' cy='205' r='3' fill='%23059669' fill-opacity='0.25'/%3E%3C/g%3E%3C/svg%3E");
+    radial-gradient(rgba(15, 118, 110, 0.12) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='260' viewBox='0 0 320 260'%3E%3Cg fill='none' stroke='%230284c7' stroke-opacity='0.16' stroke-width='1.2'%3E%3Cpath d='M20 210 H120 L150 180 H290'/%3E%3Cpath d='M40 235 H160 L190 205 H300' stroke='%23059669' stroke-opacity='0.16'/%3E%3Ccircle cx='150' cy='180' r='3.5' fill='%230284c7' fill-opacity='0.3'/%3E%3Ccircle cx='190' cy='205' r='3.5' fill='%23059669' fill-opacity='0.3'/%3E%3C/g%3E%3C/svg%3E");
   background-size: 20px 20px, cover;
-  border: 1px solid #cbd9e2;
+  border: 1px solid #bad0dc;
   border-top: 2px solid #059669;
   border-radius: 6px;
   color: #1e293b;
-  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
 }
 
 .hb-homelab .hb-panel-title {
@@ -801,8 +808,8 @@ code {
   align-items: center;
   justify-content: space-between;
   padding: 0.58rem 1rem;
-  background: #edf4f7;
-  border-bottom: 1px solid #cbd9e2;
+  background: #eaf3f7;
+  border-bottom: 1px solid #bad0dc;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.84rem;
   font-weight: 600;
@@ -849,7 +856,7 @@ code {
     transparent 4px
   );
   border: 1px solid #454138;
-  box-shadow: 5px 5px 0 rgba(69, 65, 56, 0.16);
+  box-shadow: 5px 5px 0 rgba(69, 65, 56, 0.18);
   color: #454138;
 }
 
@@ -908,17 +915,17 @@ code {
 .hb-hiking {
   position: relative;
   overflow: hidden;
-  background-color: #eef6f0;
+  background-color: #eaf5ed;
   background-image:
-    radial-gradient(ellipse 70% 55% at 85% 15%, rgba(16, 185, 129, 0.12), transparent 65%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260' preserveAspectRatio='xMidYMax slice'%3E%3Ccircle cx='335' cy='46' r='18' fill='%23fde68a' fill-opacity='0.45'/%3E%3Cpath d='M0 205 L70 150 L135 188 L215 128 L295 178 L360 142 L400 172 L400 260 L0 260 Z' fill='%23cfe4d6'/%3E%3Cpath d='M0 225 L55 185 L110 212 L175 170 L245 208 L315 175 L400 215 L400 260 L0 260 Z' fill='%23b5d4c0'/%3E%3C/svg%3E");
+    radial-gradient(ellipse 70% 55% at 85% 15%, rgba(16, 185, 129, 0.14), transparent 65%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260' preserveAspectRatio='xMidYMax slice'%3E%3Ccircle cx='335' cy='46' r='20' fill='%23fcd34d' fill-opacity='0.55'/%3E%3Cpath d='M0 200 L70 140 L135 184 L215 118 L295 174 L360 132 L400 166 L400 260 L0 260 Z' fill='%23c5e1cf'/%3E%3Cpath d='M0 222 L55 180 L110 210 L175 162 L245 204 L315 168 L400 212 L400 260 L0 260 Z' fill='%23a6ceb5'/%3E%3C/svg%3E");
   background-size: auto, cover;
   background-position: center, center bottom;
-  border: 1px solid #b6d6c2;
+  border: 1px solid #a8cfb8;
   border-top: 2px solid #059669;
   border-radius: 6px;
   color: #1a3326;
-  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
 }
 
 .hb-hiking .hb-panel-title {
@@ -927,18 +934,18 @@ code {
   font-size: 1.08rem;
   font-weight: 600;
   color: #14532d;
-  border-bottom: 1px solid rgba(20, 83, 45, 0.14);
+  border-bottom: 1px solid rgba(20, 83, 45, 0.16);
 }
 
 .hb-hiking .hb-panel-body {
-  color: #294938;
+  color: #244333;
 }
 
 /* =========================================================
-   7. CONTACT & FOOTER (Warm Light Ivory)
+   7. CONTACT & FOOTER (Warm Parchment)
    ========================================================= */
 .biome-contact {
-  background: #f8f7f3;
+  background: #f7f0e4;
   color: #1a1f2c;
   padding: 3.25rem 0 4rem;
 }
@@ -960,13 +967,13 @@ code {
 
 .biome-contact p {
   margin: 0;
-  color: #525866;
+  color: #4b5563;
 }
 
 .site-footer {
-  background: #eceae3;
-  border-top: 1px solid #d9d5cb;
-  color: #525866;
+  background: #eae0cf;
+  border-top: 1px solid #d5c7b0;
+  color: #4b5563;
   padding: 1.35rem 0;
   font-size: 0.84rem;
 }
@@ -991,7 +998,7 @@ code {
 
 @media (max-width: 760px) {
   .fractal-bridge {
-    height: 56px;
+    height: 64px;
   }
 
   .arch-grid,
