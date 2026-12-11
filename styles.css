@@ -1361,6 +1361,99 @@ code {
 }
 
 /* =========================================================
+   Dedicated Per-Biome Typography
+   ========================================================= */
+/* Overview & Contact: Source Serif 4 + Source Sans 3 */
+.biome-overview,
+.biome-contact {
+  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.biome-overview h1,
+.biome-overview .ov-subheading,
+.biome-contact h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+}
+
+/* Computer Architecture: Space Grotesk + IBM Plex Sans / Mono */
+.biome-arch {
+  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.biome-arch h2,
+.biome-arch h3 {
+  font-family: "Space Grotesk", sans-serif;
+}
+.biome-arch .arch-kicker,
+.biome-arch .arch-tag,
+.biome-arch .arch-chip,
+.biome-arch .arch-venue,
+.biome-arch .arch-copy,
+.biome-arch .arch-teach-list li span,
+.biome-arch code {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+/* Robotics: Chakra Petch + Plus Jakarta Sans */
+.biome-robotics {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.biome-robotics h2,
+.biome-robotics h3 {
+  font-family: "Chakra Petch", sans-serif;
+  letter-spacing: 0.01em;
+}
+
+/* Skills: Outfit + Work Sans */
+.biome-skills {
+  font-family: "Work Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.biome-skills h2,
+.biome-skills h3 {
+  font-family: "Outfit", sans-serif;
+}
+
+/* Other Projects: Bricolage Grotesque + Inter */
+.biome-other {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.biome-other h2,
+.biome-other h3 {
+  font-family: "Bricolage Grotesque", sans-serif;
+}
+
+/* Hobbies Header: Playfair Display */
+.biome-hobbies h2 {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Homelab Box: IBM Plex Sans + JetBrains Mono */
+.hb-homelab {
+  font-family: "IBM Plex Sans", sans-serif;
+}
+.hb-homelab .hb-panel-title {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Gaming Box (NieR): Rajdhani + JetBrains Mono */
+.hb-nier {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 0.98rem;
+  font-weight: 500;
+}
+.hb-nier .hb-panel-title {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 0.96rem;
+  letter-spacing: 0.12em;
+}
+
+/* Hiking Box (Nature): Fraunces + Nunito Sans */
+.hb-hiking {
+  font-family: "Nunito Sans", sans-serif;
+}
+.hb-hiking .hb-panel-title {
+  font-family: "Fraunces", Georgia, serif;
+}
+
+/* =========================================================
    Responsive
    ========================================================= */
 @media (max-width: 900px) {
