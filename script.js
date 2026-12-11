@@ -8,8 +8,8 @@
   // Recursive Sierpinski-subdivided triangle fractal borders between biomes
   const buildTriangleFractal = (container, seed) => {
     const W = 1600;
-    const H = 140;
-    const B = 160;
+    const H = 84;
+    const B = 96;
     const NS = "http://www.w3.org/2000/svg";
 
     const hashPts = (pts) => {
@@ -29,10 +29,10 @@
       const cx = (pts[0][0] + pts[1][0] + pts[2][0]) / 3;
       const cy = (pts[0][1] + pts[1][1] + pts[2][1]) / 3;
       const ridge =
-        70 +
-        18 * Math.sin(cx * 0.0052 + seed * 1.7) +
-        10 * Math.cos(cx * 0.014 - seed * 0.9);
-      const u = (cy - ridge) / 48;
+        42 +
+        11 * Math.sin(cx * 0.008 + seed * 1.7) +
+        6 * Math.cos(cx * 0.021 - seed * 0.9);
+      const u = (cy - ridge) / 28;
       const h = hashPts(pts);
 
       if (depth < 4 && Math.abs(u) < 1.15) {
@@ -70,7 +70,7 @@
       }
     };
 
-    for (let x = -80; x < W + 80; x += B) {
+    for (let x = -B / 2; x < W + B / 2; x += B) {
       subdivide([[x, H], [x + B, H], [x + B / 2, 0]], 0, false);
       subdivide([[x + B / 2, 0], [x + 1.5 * B, 0], [x + B, H]], 0, false);
     }
@@ -101,7 +101,7 @@
     svg.appendChild(frag);
 
     const seamRect = document.createElementNS(NS, "rect");
-    seamRect.setAttribute("y", "138");
+    seamRect.setAttribute("y", String(H - 2));
     seamRect.setAttribute("width", String(W));
     seamRect.setAttribute("height", "4");
     seamRect.setAttribute("fill", "var(--to)");
