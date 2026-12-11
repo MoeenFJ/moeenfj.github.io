@@ -222,6 +222,47 @@ code {
   margin-bottom: 0.3rem;
 }
 
+.ov-card-with-logo {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.45rem;
+}
+
+.ov-card-title-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.35rem 0.65rem;
+  flex: 1;
+}
+
+.eslab-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 6px;
+  border: 1px solid #d9ccb6;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: #ffffff;
+}
+
+.robo-badge-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.eslab-badge-img {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  border: 1px solid #b5d5e3;
+  object-fit: cover;
+  background: #ffffff;
+}
+
 .ov-card h3 {
   margin: 0;
   font-size: 1rem;
@@ -1135,6 +1176,23 @@ code {
 
 .hb-hiking .hb-panel-body {
   color: #244333;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.hb-hiking-photo {
+  border-color: #a8cfb8;
+}
+
+.hb-hiking-photo img {
+  aspect-ratio: 4 / 3;
+}
+
+.hb-hiking-photo figcaption {
+  border-top-color: #cde3d6;
+  color: #244333;
+  background: rgba(255, 255, 255, 0.9);
 }
 
 /* =========================================================
