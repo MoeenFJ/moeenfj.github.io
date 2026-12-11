@@ -147,7 +147,6 @@
 - **Subtitle**: Self-hosted infrastructure, story-driven games, and getting outdoors.
 
 ### 6.1 Homelab
-- Daily-driving **Arch Linux**, **CachyOS**, and **NixOS** on workstations alongside **LineageOS** on mobile.
 - Running a self-hosted **Proxmox** virtualization setup hosting **Home Assistant**, automated workflows in **n8n**, and local assistant tooling via **Ollama**.
 
 ### 6.2 Gaming
