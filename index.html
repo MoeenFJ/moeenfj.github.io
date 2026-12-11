@@ -17,21 +17,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Shared SVG Fractal Turbulence Filters for Organic Biome Transitions -->
-  <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
-    <defs>
-      <filter id="fractal-dissolve-a" x="-10%" y="-10%" width="120%" height="120%">
-        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.045" numOctaves="4" seed="11" result="noise" />
-        <feDisplacementMap in="SourceGraphic" in2="noise" scale="52" xChannelSelector="R" yChannelSelector="G" />
-      </filter>
-      <filter id="fractal-dissolve-b" x="-10%" y="-10%" width="120%" height="120%">
-        <feTurbulence type="fractalNoise" baseFrequency="0.015 0.05" numOctaves="4" seed="27" result="noise" />
-        <feDisplacementMap in="SourceGraphic" in2="noise" scale="48" xChannelSelector="G" yChannelSelector="B" />
-      </filter>
-    </defs>
-  </svg>
-
-  <main>
+<main>
     <!-- =====================================================
          1. OVERVIEW (Professions + Academic)
          ===================================================== -->
@@ -133,17 +119,7 @@
     </section>
 
     <!-- Fractal Transition: Overview -> Computer Architecture -->
-    <div class="fractal-bridge" style="--from:#f8f7f3; --to:#eef2f7;" aria-hidden="true">
-      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
-        <rect width="1440" height="150" fill="var(--from)" />
-        <g filter="url(#fractal-dissolve-a)">
-          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.3" />
-          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.6" />
-          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
-        </g>
-        <rect y="138" width="1440" height="20" fill="var(--to)" />
-      </svg>
-    </div>
+    <div class="fractal-bridge" style="--from:#f8f7f3; --to:#eef2f7;" aria-hidden="true" data-seed="13"></div>
 
     <!-- =====================================================
          2. COMPUTER ARCHITECTURE
@@ -231,17 +207,7 @@
     </section>
 
     <!-- Fractal Transition: Computer Architecture -> Robotics -->
-    <div class="fractal-bridge" style="--from:#eef2f7; --to:#0c131d;" aria-hidden="true">
-      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
-        <rect width="1440" height="150" fill="var(--from)" />
-        <g filter="url(#fractal-dissolve-b)">
-          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.3" />
-          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.6" />
-          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
-        </g>
-        <rect y="138" width="1440" height="20" fill="var(--to)" />
-      </svg>
-    </div>
+    <div class="fractal-bridge" style="--from:#eef2f7; --to:#0c131d;" aria-hidden="true" data-seed="26"></div>
 
     <!-- =====================================================
          3. ROBOTICS
@@ -317,17 +283,7 @@
     </section>
 
     <!-- Fractal Transition: Robotics -> Skills -->
-    <div class="fractal-bridge" style="--from:#0d141e; --to:#171a20;" aria-hidden="true">
-      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
-        <rect width="1440" height="150" fill="var(--from)" />
-        <g filter="url(#fractal-dissolve-a)">
-          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.32" />
-          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.65" />
-          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
-        </g>
-        <rect y="138" width="1440" height="20" fill="var(--to)" />
-      </svg>
-    </div>
+    <div class="fractal-bridge" style="--from:#0d141e; --to:#171a20;" aria-hidden="true" data-seed="39"></div>
 
     <!-- =====================================================
          4. SKILLS
@@ -378,17 +334,7 @@
     </section>
 
     <!-- Fractal Transition: Skills -> Other Projects -->
-    <div class="fractal-bridge" style="--from:#171a20; --to:#f2f3f5;" aria-hidden="true">
-      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
-        <rect width="1440" height="150" fill="var(--from)" />
-        <g filter="url(#fractal-dissolve-b)">
-          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.3" />
-          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.6" />
-          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
-        </g>
-        <rect y="138" width="1440" height="20" fill="var(--to)" />
-      </svg>
-    </div>
+    <div class="fractal-bridge" style="--from:#171a20; --to:#f2f3f5;" aria-hidden="true" data-seed="52"></div>
 
     <!-- =====================================================
          5. OTHER PROJECTS
@@ -455,17 +401,7 @@
     </section>
 
     <!-- Fractal Transition: Other Projects -> Hobbies -->
-    <div class="fractal-bridge" style="--from:#f2f3f5; --to:#d5cab4;" aria-hidden="true">
-      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
-        <rect width="1440" height="150" fill="var(--from)" />
-        <g filter="url(#fractal-dissolve-a)">
-          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.3" />
-          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.6" />
-          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
-        </g>
-        <rect y="138" width="1440" height="20" fill="var(--to)" />
-      </svg>
-    </div>
+    <div class="fractal-bridge" style="--from:#f2f3f5; --to:#d5cab4;" aria-hidden="true" data-seed="65"></div>
 
     <!-- =====================================================
          6. HOBBIES (Homelab, Gaming, Hiking)
@@ -520,17 +456,7 @@
     </section>
 
     <!-- Fractal Transition: Hobbies -> Contact -->
-    <div class="fractal-bridge" style="--from:#c9c3ab; --to:#f8f7f3;" aria-hidden="true">
-      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
-        <rect width="1440" height="150" fill="var(--from)" />
-        <g filter="url(#fractal-dissolve-b)">
-          <rect x="-120" y="64" width="1680" height="130" fill="var(--to)" opacity="0.3" />
-          <rect x="-120" y="92" width="1680" height="110" fill="var(--to)" opacity="0.6" />
-          <rect x="-120" y="118" width="1680" height="90" fill="var(--to)" />
-        </g>
-        <rect y="138" width="1440" height="20" fill="var(--to)" />
-      </svg>
-    </div>
+    <div class="fractal-bridge" style="--from:#c9c3ab; --to:#f8f7f3;" aria-hidden="true" data-seed="78"></div>
 
     <!-- =====================================================
          7. CONTACT

@@ -61,7 +61,7 @@ code {
 }
 
 /* =========================================================
-   Organic Fractal Gradient Transitions Between Biomes
+   Recursive Triangle Fractal Transitions Between Biomes
    ========================================================= */
 .fractal-bridge {
   width: 100%;
@@ -70,6 +70,7 @@ code {
   line-height: 0;
   pointer-events: none;
   margin: -1px 0;
+  background: linear-gradient(to bottom, var(--from), var(--to));
 }
 
 .fractal-bridge svg {
