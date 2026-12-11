@@ -707,23 +707,25 @@ code {
 }
 
 /* =========================================================
-   6. HOBBIES: NATURE BIOME + 3 GAME-THEMED BOXES
+   6. HOBBIES: ABSTRACT SECTION + HOMELAB / NIER / NATURE BOXES
    ========================================================= */
 .biome-hobbies {
-  background-color: #0e1814;
-  color: #e6efe9;
+  background-color: #111118;
+  color: #e7e7ef;
   padding: 4.5rem 0 4.75rem;
 }
 
-/* Misty Alpine Mountains & Pine Forest SVG Wallpaper */
+/* Abstract Flowing Geometric Curves & Soft Aura Wallpaper */
 .biome-hobbies::before {
   content: "";
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to bottom, #0e1814 0%, transparent 15%, transparent 86%, #0e1814 100%),
-    radial-gradient(ellipse 65% 50% at 50% 10%, rgba(110, 231, 183, 0.09), transparent 65%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 520' preserveAspectRatio='xMidYMax slice'%3E%3Cdefs%3E%3ClinearGradient id='mist' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%231b3529' stop-opacity='0.25'/%3E%3Cstop offset='100%25' stop-color='%230e1814' stop-opacity='0.95'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='1180' cy='96' r='36' fill='%23d1fae5' fill-opacity='0.08'/%3E%3Ccircle cx='210' cy='72' r='1.5' fill='%23d1fae5' fill-opacity='0.25'/%3E%3Ccircle cx='440' cy='54' r='1.2' fill='%23d1fae5' fill-opacity='0.2'/%3E%3Ccircle cx='860' cy='68' r='1.6' fill='%23d1fae5' fill-opacity='0.22'/%3E%3Cpath d='M0 360 L180 235 L330 315 L520 190 L710 295 L910 205 L1100 285 L1290 175 L1440 250 L1440 520 L0 520 Z' fill='%2314261e'/%3E%3Cpath d='M0 390 L140 310 L290 365 L460 275 L640 355 L820 265 L1030 350 L1220 260 L1440 340 L1440 520 L0 520 Z' fill='%23102019'/%3E%3Crect y='310' width='1440' height='210' fill='url(%23mist)'/%3E%3Cpath d='M0 445 L65 405 L95 435 L145 385 L190 438 L240 400 L285 445 L345 395 L395 442 L450 405 L505 448 L565 395 L615 440 L675 402 L735 446 L795 398 L855 444 L915 402 L975 445 L1035 395 L1095 442 L1155 404 L1215 448 L1280 396 L1340 442 L1395 408 L1440 438 L1440 520 L0 520 Z' fill='%230b1410'/%3E%3C/svg%3E") center bottom / cover no-repeat;
+    linear-gradient(to bottom, #111118 0%, transparent 14%, transparent 86%, #111118 100%),
+    radial-gradient(ellipse 48% 55% at 14% 25%, rgba(139, 92, 246, 0.13), transparent 65%),
+    radial-gradient(ellipse 46% 52% at 88% 75%, rgba(56, 189, 248, 0.1), transparent 65%),
+    radial-gradient(ellipse 40% 45% at 52% 50%, rgba(16, 185, 129, 0.06), transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 520' preserveAspectRatio='xMidYMid slice'%3E%3Cg fill='none' stroke='%23a78bfa' stroke-opacity='0.12' stroke-width='1.2'%3E%3Cpath d='M-80 390 C 260 190, 520 470, 880 250 S 1320 120, 1520 290'/%3E%3Cpath d='M-80 430 C 290 230, 540 500, 910 280 S 1350 160, 1520 330' stroke='%2338bdf8' stroke-opacity='0.09'/%3E%3Cpath d='M-80 120 C 310 280, 660 40, 1020 220 S 1340 380, 1520 190' stroke='%2334d399' stroke-opacity='0.08'/%3E%3Ccircle cx='1160' cy='140' r='110' stroke-opacity='0.07'/%3E%3Ccircle cx='1160' cy='140' r='175' stroke-dasharray='5 8' stroke-opacity='0.06'/%3E%3Ccircle cx='240' cy='380' r='95' stroke='%2338bdf8' stroke-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E") center / cover no-repeat;
   z-index: 0;
 }
 
@@ -735,7 +737,7 @@ code {
   display: block;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.74rem;
-  color: #6ee7b7;
+  color: #a78bfa;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   margin-bottom: 0.25rem;
@@ -744,12 +746,12 @@ code {
 .biome-hobbies h2 {
   margin: 0 0 0.35rem;
   font-size: 1.85rem;
-  color: #f0fdf4;
+  color: #f4f4f8;
 }
 
 .hb-sub {
   margin: 0;
-  color: #a7c4b5;
+  color: #a5a6bd;
   font-size: 0.95rem;
 }
 
@@ -769,6 +771,8 @@ code {
   padding: 1.15rem 1.2rem;
   font-size: 0.9rem;
   flex-grow: 1;
+  position: relative;
+  z-index: 1;
 }
 
 .hb-panel-body p {
@@ -779,9 +783,68 @@ code {
   margin-bottom: 0;
 }
 
-/* --- Box 1: NieR:Automata / YoRHa Theme --- */
+/* --- Box 1: Networking & Homelab Theme --- */
+.hb-homelab {
+  background-color: rgba(13, 19, 24, 0.95);
+  background-image:
+    radial-gradient(rgba(52, 211, 153, 0.1) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='260' viewBox='0 0 320 260'%3E%3Cg fill='none' stroke='%2338bdf8' stroke-opacity='0.09' stroke-width='1'%3E%3Cpath d='M20 210 H120 L150 180 H290'/%3E%3Cpath d='M40 235 H160 L190 205 H300' stroke='%2334d399' stroke-opacity='0.1'/%3E%3Ccircle cx='150' cy='180' r='3' fill='%2338bdf8' fill-opacity='0.25'/%3E%3Ccircle cx='190' cy='205' r='3' fill='%2334d399' fill-opacity='0.25'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 20px 20px, cover;
+  border: 1px solid #263542;
+  border-top: 2px solid #34d399;
+  border-radius: 6px;
+  color: #dbe4ec;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+}
+
+.hb-homelab .hb-panel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.58rem 1rem;
+  background: rgba(18, 27, 34, 0.96);
+  border-bottom: 1px solid #263542;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #f0f6fa;
+}
+
+.rack-leds {
+  display: inline-flex;
+  gap: 5px;
+}
+
+.rack-leds i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 6px rgba(52, 211, 153, 0.6);
+  display: block;
+}
+
+.rack-leds i:nth-child(2) {
+  background: #38bdf8;
+  box-shadow: 0 0 6px rgba(56, 189, 248, 0.55);
+}
+
+.rack-leds i:nth-child(3) {
+  background: #475569;
+  box-shadow: none;
+}
+
+.hb-homelab .hb-panel-body {
+  color: #b0c0cf;
+}
+
+.hb-homelab strong {
+  color: #f1f5f9;
+}
+
+/* --- Box 2: Gaming — NieR:Automata / YoRHa Theme --- */
 .hb-nier {
-  background-color: rgba(34, 32, 27, 0.95);
+  background-color: rgba(34, 32, 27, 0.96);
   background-image: repeating-linear-gradient(
     0deg,
     rgba(218, 212, 187, 0.025) 0px,
@@ -797,7 +860,7 @@ code {
 .hb-nier .hb-panel-title {
   background: #dad4bb;
   color: #2f2c25;
-  padding: 0.5rem 0.9rem;
+  padding: 0.52rem 0.9rem;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.82rem;
   font-weight: 700;
@@ -812,107 +875,67 @@ code {
   color: #cfc9b0;
 }
 
-.hb-nier strong {
-  color: #f3eed9;
-}
-
-/* --- Box 2: Clair Obscur: Expedition 33 Theme (Belle Epoque Chiaroscuro Gold) --- */
-.hb-exp33 {
-  background: linear-gradient(155deg, rgba(30, 21, 36, 0.96) 0%, rgba(16, 13, 22, 0.97) 100%);
-  border: 1px solid #b89242;
-  box-shadow:
-    inset 0 0 0 4px rgba(16, 13, 22, 0.9),
-    inset 0 0 0 5px rgba(212, 175, 55, 0.28),
-    0 10px 26px rgba(0, 0, 0, 0.38);
-  color: #e8e0d0;
-  position: relative;
-}
-
-.hb-exp33 .hb-panel-title {
-  font-family: "Cinzel", Georgia, serif;
-  padding: 0.65rem 1.15rem 0.5rem;
-  font-size: 1.02rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #e6c677;
-  border-bottom: 1px solid rgba(212, 175, 55, 0.32);
-  background: radial-gradient(ellipse at top left, rgba(212, 175, 55, 0.12), transparent 70%);
-}
-
-.hb-exp33 .hb-fav-label {
-  color: #d6ba78;
+.hb-nier .hb-fav-label {
+  color: #e9e3cc;
   font-weight: 600;
-  margin-bottom: 0.55rem;
-  font-family: "Source Serif 4", Georgia, serif;
-  font-style: italic;
+  margin-bottom: 0.45rem;
 }
 
-.hb-exp33 .hb-list {
+.hb-nier .hb-list {
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-.hb-exp33 .hb-list li {
-  margin-bottom: 0.55rem;
-  padding-left: 1rem;
+.hb-nier .hb-list li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.95rem;
   position: relative;
-  color: #dcd3c2;
 }
 
-.hb-exp33 .hb-list li:last-child {
+.hb-nier .hb-list li:last-child {
   margin-bottom: 0;
 }
 
-.hb-exp33 .hb-list li::before {
-  content: "✦";
+.hb-nier .hb-list li::before {
+  content: "▪";
   position: absolute;
   left: 0;
-  font-size: 0.72rem;
-  top: 0.15rem;
-  color: #d4af37;
+  color: #dad4bb;
 }
 
-.hb-exp33 strong {
-  color: #f8eed7;
+.hb-nier strong {
+  color: #f6f1dd;
 }
 
-/* --- Box 3: Final Fantasy XIV Theme (Eorzea Royal Blue & Aetheryte Gold) --- */
-.hb-ff14 {
-  background: linear-gradient(160deg, rgba(19, 32, 58, 0.96) 0%, rgba(10, 18, 34, 0.97) 100%);
-  border: 1px solid #c2a25b;
-  border-radius: 4px;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 236, 179, 0.28),
-    inset 0 0 0 1px rgba(103, 232, 249, 0.16),
-    0 10px 26px rgba(0, 0, 0, 0.35);
-  color: #e2e8f0;
+/* --- Box 3: Hiking — Nature & Alpine Pine Theme --- */
+.hb-hiking {
+  position: relative;
+  overflow: hidden;
+  background-color: #0e1c16;
+  background-image:
+    radial-gradient(ellipse 70% 55% at 85% 15%, rgba(110, 231, 183, 0.12), transparent 65%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260' preserveAspectRatio='xMidYMax slice'%3E%3Ccircle cx='335' cy='46' r='16' fill='%23d1fae5' fill-opacity='0.12'/%3E%3Cpath d='M0 205 L70 150 L135 188 L215 128 L295 178 L360 142 L400 172 L400 260 L0 260 Z' fill='%2313281f'/%3E%3Cpath d='M0 225 L55 185 L110 212 L175 170 L245 208 L315 175 L400 215 L400 260 L0 260 Z' fill='%230b1611'/%3E%3C/svg%3E");
+  background-size: auto, cover;
+  background-position: center, center bottom;
+  border: 1px solid rgba(110, 231, 183, 0.28);
+  border-top: 2px solid #6ee7b7;
+  border-radius: 6px;
+  color: #e6f2ec;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
 }
 
-.hb-ff14 .hb-panel-title {
-  font-family: "Cinzel", Georgia, serif;
-  padding: 0.6rem 1.1rem;
-  font-size: 0.96rem;
+.hb-hiking .hb-panel-title {
+  font-family: "Source Serif 4", Georgia, serif;
+  padding: 0.62rem 1.1rem 0.52rem;
+  font-size: 1.08rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #f3e0ad;
-  background: linear-gradient(to right, rgba(34, 62, 112, 0.8), rgba(14, 26, 48, 0.85));
-  border-bottom: 1px solid rgba(194, 162, 91, 0.45);
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
+  color: #d1fae5;
+  border-bottom: 1px solid rgba(110, 231, 183, 0.2);
 }
 
-.ff-crystal {
-  color: #67e8f9;
-  text-shadow: 0 0 8px rgba(103, 232, 249, 0.75);
-  font-size: 0.9rem;
-}
-
-.hb-ff14 .hb-panel-body {
-  color: #cbd5e1;
+.hb-hiking .hb-panel-body {
+  color: #bdd4c8;
 }
 
 /* =========================================================
