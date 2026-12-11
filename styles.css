@@ -796,6 +796,11 @@ code {
   padding: 0.45rem;
 }
 
+.media-card.media-pixelated img {
+  image-rendering: pixelated;
+  aspect-ratio: 2 / 1;
+}
+
 .media-card figcaption {
   padding: 0.45rem 0.65rem;
   font-family: "JetBrains Mono", monospace;
