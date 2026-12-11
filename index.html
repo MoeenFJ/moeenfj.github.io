@@ -238,6 +238,20 @@
             <p>
               End-to-end autonomous driving platform spanning custom simulation, perception, planning, and embedded deployment. Built <strong>BAVS</strong> in Godot 4 with a C++ GStreamer extension streaming virtual frames via Linux shared-memory IPC, a 5-stage autonomy pipeline (BEV inverse homography, Hybrid STDC CNN, Frenet-frame planner, speed-adaptive PID), and zero-copy RKMPI C++ execution on a Rockchip RV1103 (Luckfox Pico Plus, 0.5 TOPS NPU) interfacing over UART with an ESP32 Super Mini ECU.
             </p>
+            <div class="robo-media-grid">
+              <figure class="media-card">
+                <img src="pics/autocar/car.jpg" alt="1/10th Scale Autonomous Vehicle hardware build with RV1103, ESP32, and CSI camera" loading="lazy" />
+                <figcaption>1/10th Hardware Build (RV1103 + ESP32 + CSI Camera)</figcaption>
+              </figure>
+              <figure class="media-card">
+                <img src="pics/autocar/sim.png" alt="BAVS Godot 4 simulator showing 3D scene, camera view, BEV segmentation, and Frenet trajectory" loading="lazy" />
+                <figcaption>BAVS Simulator, BEV Segmentation &amp; Frenet Path</figcaption>
+              </figure>
+              <figure class="media-card media-contain">
+                <img src="pics/autocar/hybrid_stdc_architecture.png" alt="Hybrid STDC segmentation CNN architecture diagram (211k params)" loading="lazy" />
+                <figcaption>Hybrid STDC Architecture (211k params, INT8)</figcaption>
+              </figure>
+            </div>
             <div class="robo-links">
               <a href="https://github.com/MoeenFJ/Bachelor-s-project" target="_blank" rel="noopener noreferrer">Thesis Repo ↗</a>
               <a href="https://github.com/MoeenFJ/AVS" target="_blank" rel="noopener noreferrer">AVS Sim ↗</a>
@@ -260,6 +274,10 @@
             <p>
               2-DOF autonomous sports robot with dual high-speed rotating disc launchers, omni-directional X-drive wheels, stepper pan-tilt, custom 2-layer Altium PCB (buck regulators, H-bridges, optoisolators, protection circuits), multi-threaded FreeRTOS firmware, and an async embedded HTTP server for wireless calibration and live diagnostics.
             </p>
+            <figure class="media-card media-single">
+              <img src="pics/tennisbot/pasted%20file.jpg" alt="Autonomous Tennis Ball Shooter Robot with omni-directional X-drive and dual disc launchers" loading="lazy" />
+              <figcaption>Autonomous Tennis Ball Shooter Robot (Omni X-Drive &amp; Dual Launchers)</figcaption>
+            </figure>
           </article>
 
           <article class="robo-card">
@@ -486,6 +504,14 @@
       <span>Tehran, Iran · Hosted on GitHub Pages</span>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Enlarged image preview">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close image preview">Close ✕</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
