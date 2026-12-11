@@ -733,6 +733,12 @@ code {
   object-position: center 42%;
 }
 
+.media-card.media-contain img {
+  object-fit: contain;
+  background: #ffffff;
+  padding: 0.45rem;
+}
+
 .media-card figcaption {
   padding: 0.45rem 0.65rem;
   font-family: "JetBrains Mono", monospace;
