@@ -238,7 +238,8 @@ code {
   flex: 1;
 }
 
-.eslab-logo {
+.eslab-logo,
+.org-logo {
   width: 42px;
   height: 42px;
   border-radius: 6px;
@@ -246,6 +247,11 @@ code {
   object-fit: cover;
   flex-shrink: 0;
   background: #ffffff;
+}
+
+.org-logo-round {
+  border-radius: 50%;
+  padding: 2px;
 }
 
 .robo-badge-logo {
@@ -329,6 +335,9 @@ code {
 }
 
 .arch-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.74rem;
   padding: 0.35rem 0.7rem;
@@ -336,6 +345,13 @@ code {
   border: 1px solid #b4c0e4;
   color: #3730a3;
   font-weight: 600;
+}
+
+.ut-chip-img {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  object-fit: contain;
 }
 
 .arch-grid {
