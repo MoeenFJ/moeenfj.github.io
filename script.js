@@ -5,12 +5,39 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  // Recursive Sierpinski-subdivided triangle fractal borders between biomes
+  const parseHex = (hex) => {
+    const clean = hex.trim().replace("#", "");
+    const full =
+      clean.length === 3
+        ? clean
+            .split("")
+            .map((c) => c + c)
+            .join("")
+        : clean;
+    const n = parseInt(full, 16);
+    return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+  };
+
+  const mixRgb = (a, b, t) => {
+    const r = Math.round(a[0] + (b[0] - a[0]) * t);
+    const g = Math.round(a[1] + (b[1] - a[1]) * t);
+    const bl = Math.round(a[2] + (b[2] - a[2]) * t);
+    return `rgb(${r},${g},${bl})`;
+  };
+
+  // Solid-color recursive triangle fractal borders following a smooth gradient
   const buildTriangleFractal = (container, seed) => {
     const W = 1600;
     const H = 84;
-    const B = 96;
+    const rowH = H / 2;
+    const B = 48;
     const NS = "http://www.w3.org/2000/svg";
+
+    const styles = getComputedStyle(container);
+    const fromHex = styles.getPropertyValue("--from").trim() || "#ffffff";
+    const toHex = styles.getPropertyValue("--to").trim() || "#000000";
+    const fromRgb = parseHex(fromHex);
+    const toRgb = parseHex(toHex);
 
     const hashPts = (pts) => {
       let h = (2166136261 ^ seed) >>> 0;
@@ -25,54 +52,46 @@
 
     const leaves = [];
 
-    const subdivide = (pts, depth, isCenter) => {
+    const subdivide = (pts, depth) => {
       const cx = (pts[0][0] + pts[1][0] + pts[2][0]) / 3;
       const cy = (pts[0][1] + pts[1][1] + pts[2][1]) / 3;
       const ridge =
-        42 +
-        11 * Math.sin(cx * 0.008 + seed * 1.7) +
-        6 * Math.cos(cx * 0.021 - seed * 0.9);
-      const u = (cy - ridge) / 28;
+        rowH +
+        8 * Math.sin(cx * 0.008 + seed * 1.7) +
+        4 * Math.cos(cx * 0.021 - seed * 0.9);
+      const dist = Math.abs(cy - ridge);
       const h = hashPts(pts);
 
-      if (depth < 4 && Math.abs(u) < 1.15) {
-        if (isCenter && depth >= 2 && h % 10 < 3) {
-          // Preserve Sierpinski center triangle cutout
-        } else if (h % 100 < 90 - depth * 7) {
-          const [p0, p1, p2] = pts;
-          const m01 = [(p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2];
-          const m12 = [(p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2];
-          const m20 = [(p2[0] + p0[0]) / 2, (p2[1] + p0[1]) / 2];
-          subdivide([p0, m01, m20], depth + 1, false);
-          subdivide([m01, p1, m12], depth + 1, false);
-          subdivide([m20, m12, p2], depth + 1, false);
-          subdivide([m01, m12, m20], depth + 1, true);
-          return;
-        }
-      }
-
-      if (u < -0.92) return;
-      if (u > 0.92) {
-        leaves.push([pts, 1.0]);
+      const maxSubChance = dist < 18 ? 86 : dist < 30 ? 55 : 20;
+      if (depth < 3 && h % 100 < maxSubChance - depth * 12) {
+        const [p0, p1, p2] = pts;
+        const m01 = [(p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2];
+        const m12 = [(p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2];
+        const m20 = [(p2[0] + p0[0]) / 2, (p2[1] + p0[1]) / 2];
+        subdivide([p0, m01, m20], depth + 1);
+        subdivide([m01, p1, m12], depth + 1);
+        subdivide([m20, m12, p2], depth + 1);
+        subdivide([m01, m12, m20], depth + 1);
         return;
       }
 
-      const prob = (u + 0.92) / 1.84;
-      const r = (h % 1000) / 1000;
-      if (r < prob * 0.96 + 0.04) {
-        const step = prob * 0.78 + r * 0.22;
-        let op = 0.16;
-        if (step > 0.8) op = 1.0;
-        else if (step > 0.6) op = 0.8;
-        else if (step > 0.42) op = 0.56;
-        else if (step > 0.24) op = 0.34;
-        leaves.push([pts, op]);
-      }
+      // Smooth vertical gradient progress [0..1] with gentle crystalline facet offset
+      const rawT = Math.max(0, Math.min(1, (cy - 5) / (H - 10)));
+      const smoothT = rawT * rawT * (3 - 2 * rawT);
+      const edgeFade = Math.sin(rawT * Math.PI);
+      const jitter = (((h % 1000) / 1000) - 0.5) * 0.14 * edgeFade;
+      const t = Math.max(0, Math.min(1, smoothT + jitter));
+      leaves.push([pts, mixRgb(fromRgb, toRgb, t)]);
     };
 
-    for (let x = -B / 2; x < W + B / 2; x += B) {
-      subdivide([[x, H], [x + B, H], [x + B / 2, 0]], 0, false);
-      subdivide([[x + B / 2, 0], [x + 1.5 * B, 0], [x + B, H]], 0, false);
+    // Full gapless 2-row triangular tessellation across -B .. W + B
+    for (let x = -B; x < W + B; x += B) {
+      // Row 0 (0 .. rowH)
+      subdivide([[x, rowH], [x + B, rowH], [x + B / 2, 0]], 0);
+      subdivide([[x + B / 2, 0], [x + 1.5 * B, 0], [x + B, rowH]], 0);
+      // Row 1 (rowH .. H) sharing vertices along y = rowH
+      subdivide([[x, rowH], [x + B, rowH], [x + B / 2, H]], 0);
+      subdivide([[x + B / 2, H], [x + 1.5 * B, H], [x + B, rowH]], 0);
     }
 
     const svg = document.createElementNS(NS, "svg");
@@ -82,30 +101,19 @@
     const bgRect = document.createElementNS(NS, "rect");
     bgRect.setAttribute("width", String(W));
     bgRect.setAttribute("height", String(H));
-    bgRect.setAttribute("fill", "var(--from)");
+    bgRect.setAttribute("fill", fromHex);
     svg.appendChild(bgRect);
 
     const frag = document.createDocumentFragment();
-    for (const [pts, op] of leaves) {
+    for (const [pts, color] of leaves) {
       const poly = document.createElementNS(NS, "polygon");
       poly.setAttribute("points", pts.map((p) => `${p[0]},${p[1]}`).join(" "));
-      poly.setAttribute("fill", "var(--to)");
-      if (op < 1.0) {
-        poly.setAttribute("fill-opacity", String(op));
-      } else {
-        poly.setAttribute("stroke", "var(--to)");
-        poly.setAttribute("stroke-width", "0.6");
-      }
+      poly.setAttribute("fill", color);
+      poly.setAttribute("stroke", color);
+      poly.setAttribute("stroke-width", "0.6");
       frag.appendChild(poly);
     }
     svg.appendChild(frag);
-
-    const seamRect = document.createElementNS(NS, "rect");
-    seamRect.setAttribute("y", String(H - 2));
-    seamRect.setAttribute("width", String(W));
-    seamRect.setAttribute("height", "4");
-    seamRect.setAttribute("fill", "var(--to)");
-    svg.appendChild(seamRect);
 
     container.appendChild(svg);
   };
